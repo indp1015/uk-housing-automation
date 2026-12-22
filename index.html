@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UK Housing Data — UK House Price Index by Local Authority</title>
+  <meta name="description" content="UK house prices by local authority area: average prices, annual change, five-year trends and rankings from the UK House Price Index (HM Land Registry / ONS), October 2026.">
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is the average house price in the UK?",
+     "acceptedAnswer": {"@type": "Answer", "text": "The UK average house price was £272,566 in October 2026, according to the UK House Price Index."}},
+    {"@type": "Question", "name": "Are UK house prices rising or falling?",
+     "acceptedAnswer": {"@type": "Answer", "text": "UK prices were +1.1% higher than a year earlier in October 2026. Of the 360 local authority areas covered, 242 saw annual price growth and 118 saw flat or falling prices."}},
+    {"@type": "Question", "name": "Where is the most expensive place to buy a house in the UK?",
+     "acceptedAnswer": {"@type": "Answer", "text": "The most expensive area in the UK HPI is Kensington and Chelsea at £1,141,355 (October 2026). See the rankings page for the full top 20."}},
+    {"@type": "Question", "name": "What is the UK House Price Index?",
+     "acceptedAnswer": {"@type": "Answer", "text": "The UK HPI is a monthly house price index calculated from completed residential sales registered with HM Land Registry, published by HM Land Registry in partnership with ONS and available under the Open Government Licence v3.0."}}
+  ]
+}
+</script>
+
+  <link rel="canonical" href="https://uk-housing.dataindp.com/">
+  <meta property="og:title" content="UK Housing Data — UK House Price Index by Local Authority">
+  <meta property="og:description" content="UK house prices by local authority area: average prices, annual change, five-year trends and rankings from the UK House Price Index (HM Land Registry / ONS), October 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uk-housing.dataindp.com/">
+  <meta property="og:site_name" content="UK Housing Data">
+  <meta property="og:image" content="https://uk-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "UK Housing Data",
+  "url": "https://uk-housing.dataindp.com",
+  "description": "UK house prices by local authority area: average prices, annual change, five-year trends and sales volumes from the UK House Price Index.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "UK Housing Data",
+    "url": "https://uk-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/static/style.css">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="/" class="logo">UK Housing Data</a>
+      <a href="https://dataindp.com" class="hub-btn">Go Data in DP ↗</a>
+    </div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/areas.html">All Areas</a>
+      <a href="/rankings/most-undervalued.html">Fair Value</a>
+      <a href="/rankings/most-expensive.html">Rankings</a>
+      <a href="/methodology.html">Methodology</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<section class="hero">
+  <h1>UK Housing Market Data, Local Authority by Local Authority</h1>
+  <p>UK house prices by local authority area: average prices, annual change, five-year trends and sales volumes from the UK House Price Index. Based on the official UK House Price Index — October 2026.</p>
+  <div class="stat-cards">
+    <div class="stat-card"><div class="stat-label">UK average price</div><div class="stat-value">£272,566</div><div class="stat-sub">October 2026</div></div>
+    <div class="stat-card"><div class="stat-label">Annual change</div><div class="stat-value up">+1.1%</div><div class="stat-sub">vs a year earlier</div></div>
+    <div class="stat-card"><div class="stat-label">Areas covered</div><div class="stat-value">360</div><div class="stat-sub">local authorities</div></div>
+    <div class="stat-card"><div class="stat-label">Data back to</div><div class="stat-value">1969</div><div class="stat-sub">monthly series</div></div>
+  </div>
+</section>
+
+<section class="verdict-teaser">
+  <h2>Beyond the price: is it worth it?</h2>
+  <p>Anyone can rank areas by price. We also ask a harder question — what each area <em>should</em> cost given local pay, rents and unemployment. Prices sitting far below that fair value are marked <span class="verdict-badge verdict-under">Undervalued</span>, far above are <span class="verdict-badge verdict-over">Overvalued</span> (England &amp; Wales).</p>
+  
+  <div class="verdict-teaser-grid">
+    <div>
+      <h3>Most undervalued right now</h3>
+      <ul class="link-list">
+      
+        <li><a href="/areas/tower-hamlets.html">Tower Hamlets</a> — £460,854 <span class="down">-24.0%</span></li>
+      
+        <li><a href="/areas/newcastle-upon-tyne.html">Newcastle upon Tyne</a> — £213,968 <span class="down">-23.8%</span></li>
+      
+        <li><a href="/areas/dartford.html">Dartford</a> — £339,311 <span class="down">-23.3%</span></li>
+      
+        <li><a href="/areas/stevenage.html">Stevenage</a> — £303,561 <span class="down">-22.6%</span></li>
+      
+        <li><a href="/areas/southampton.html">Southampton</a> — £232,553 <span class="down">-22.1%</span></li>
+      
+      </ul>
+      <p><a href="/rankings/most-undervalued.html">Full most-undervalued top 20 →</a></p>
+    </div>
+    <div>
+      <h3>Most overvalued right now</h3>
+      <ul class="link-list">
+      
+        <li><a href="/areas/elmbridge.html">Elmbridge</a> — £737,423 <span class="up">+28.1%</span></li>
+      
+        <li><a href="/areas/powys.html">Powys</a> — £235,791 <span class="up">+27.4%</span></li>
+      
+        <li><a href="/areas/ceredigion.html">Ceredigion</a> — £252,076 <span class="up">+26.1%</span></li>
+      
+        <li><a href="/areas/north-devon.html">North Devon</a> — £280,584 <span class="up">+23.2%</span></li>
+      
+        <li><a href="/areas/derbyshire-dales.html">Derbyshire Dales</a> — £337,194 <span class="up">+23.2%</span></li>
+      
+      </ul>
+      <p><a href="/rankings/most-overvalued.html">Full most-overvalued top 20 →</a></p>
+    </div>
+  </div>
+  
+  <p class="chart-note">Fair value = the price implied by local full-time median pay, median private rent and the claimant rate, fitted across 360 local authorities. See the <a href="/methodology.html">methodology</a>.</p>
+</section>
+
+<h2>Most expensive areas in the UK</h2>
+<p>Average price, all property types, October 2026:</p>
+<table class="data-table">
+  <thead><tr><th>#</th><th>Area</th><th>Average price</th><th>Annual change</th></tr></thead>
+  <tbody>
+  
+  <tr><td>1</td><td><a href="/areas/kensington-and-chelsea.html">Kensington and Chelsea</a></td><td>£1,141,355</td><td class="down">-16.3%</td></tr>
+  
+  <tr><td>2</td><td><a href="/areas/city-of-westminster.html">City of Westminster</a></td><td>£820,375</td><td class="down">-17.7%</td></tr>
+  
+  <tr><td>3</td><td><a href="/areas/richmond-upon-thames.html">Richmond upon Thames</a></td><td>£800,763</td><td class="down">-1.3%</td></tr>
+  
+  <tr><td>4</td><td><a href="/areas/camden.html">Camden</a></td><td>£780,415</td><td class="down">-10.3%</td></tr>
+  
+  <tr><td>5</td><td><a href="/areas/elmbridge.html">Elmbridge</a></td><td>£737,423</td><td class="up">+3.2%</td></tr>
+  
+  <tr><td>6</td><td><a href="/areas/hammersmith-and-fulham.html">Hammersmith and Fulham</a></td><td>£720,266</td><td class="down">-8.0%</td></tr>
+  
+  <tr><td>7</td><td><a href="/areas/wandsworth.html">Wandsworth</a></td><td>£683,911</td><td class="down">-4.7%</td></tr>
+  
+  <tr><td>8</td><td><a href="/areas/city-of-london.html">City of London</a></td><td>£675,462</td><td class="down">-13.1%</td></tr>
+  
+  <tr><td>9</td><td><a href="/areas/st-albans.html">St Albans</a></td><td>£667,410</td><td class="up">+6.4%</td></tr>
+  
+  <tr><td>10</td><td><a href="/areas/islington.html">Islington</a></td><td>£663,207</td><td class="down">-5.9%</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Most affordable areas in the UK</h2>
+<table class="data-table">
+  <thead><tr><th>#</th><th>Area</th><th>Average price</th><th>Annual change</th></tr></thead>
+  <tbody>
+  
+  <tr><td>1</td><td><a href="/areas/inverclyde.html">Inverclyde</a></td><td>£111,360</td><td class="down">-1.5%</td></tr>
+  
+  <tr><td>2</td><td><a href="/areas/west-dunbartonshire.html">West Dunbartonshire</a></td><td>£133,295</td><td class="up">+9.8%</td></tr>
+  
+  <tr><td>3</td><td><a href="/areas/city-of-kingston-upon-hull.html">City of Kingston upon Hull</a></td><td>£133,803</td><td class="up">+2.0%</td></tr>
+  
+  <tr><td>4</td><td><a href="/areas/blackpool.html">Blackpool</a></td><td>£137,879</td><td class="up">+5.2%</td></tr>
+  
+  <tr><td>5</td><td><a href="/areas/middlesbrough.html">Middlesbrough</a></td><td>£138,071</td><td class="up">+1.0%</td></tr>
+  
+  <tr><td>6</td><td><a href="/areas/east-ayrshire.html">East Ayrshire</a></td><td>£138,199</td><td class="up">+2.8%</td></tr>
+  
+  <tr><td>7</td><td><a href="/areas/na-h-eileanan-siar.html">Na h-Eileanan Siar</a></td><td>£138,482</td><td class="down">-1.6%</td></tr>
+  
+  <tr><td>8</td><td><a href="/areas/city-of-aberdeen.html">City of Aberdeen</a></td><td>£138,506</td><td class="up">+1.7%</td></tr>
+  
+  <tr><td>9</td><td><a href="/areas/burnley.html">Burnley</a></td><td>£140,212</td><td class="up">+5.6%</td></tr>
+  
+  <tr><td>10</td><td><a href="/areas/hartlepool.html">Hartlepool</a></td><td>£140,517</td><td class="up">+9.0%</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Fastest-rising markets</h2>
+<p>Strongest annual price growth among areas with data in October 2026:</p>
+<table class="data-table">
+  <thead><tr><th>#</th><th>Area</th><th>Average price</th><th>Annual change</th></tr></thead>
+  <tbody>
+  
+  <tr><td>1</td><td><a href="/areas/pendle.html">Pendle</a></td><td>£158,444</td><td class="up">+11.0%</td></tr>
+  
+  <tr><td>2</td><td><a href="/areas/armagh-city-banbridge-and-craigavon.html">Armagh City Banbridge and Craigavon</a></td><td>£194,132</td><td class="up">+10.6%</td></tr>
+  
+  <tr><td>3</td><td><a href="/areas/west-dunbartonshire.html">West Dunbartonshire</a></td><td>£133,295</td><td class="up">+9.8%</td></tr>
+  
+  <tr><td>4</td><td><a href="/areas/newry-mourne-and-down.html">Newry Mourne and Down</a></td><td>£228,504</td><td class="up">+9.7%</td></tr>
+  
+  <tr><td>5</td><td><a href="/areas/rhondda-cynon-taf.html">Rhondda Cynon Taf</a></td><td>£171,588</td><td class="up">+9.7%</td></tr>
+  
+  <tr><td>6</td><td><a href="/areas/hartlepool.html">Hartlepool</a></td><td>£140,517</td><td class="up">+9.0%</td></tr>
+  
+  <tr><td>7</td><td><a href="/areas/lisburn-and-castlereagh.html">Lisburn and Castlereagh</a></td><td>£244,983</td><td class="up">+8.5%</td></tr>
+  
+  <tr><td>8</td><td><a href="/areas/mid-ulster.html">Mid Ulster</a></td><td>£200,727</td><td class="up">+8.4%</td></tr>
+  
+  <tr><td>9</td><td><a href="/areas/newcastle-upon-tyne.html">Newcastle upon Tyne</a></td><td>£213,968</td><td class="up">+7.9%</td></tr>
+  
+  <tr><td>10</td><td><a href="/areas/antrim-and-newtownabbey.html">Antrim and Newtownabbey</a></td><td>£210,688</td><td class="up">+7.5%</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Browse by nation</h2>
+<div class="country-grid">
+
+  <div class="country-card">
+    <h3>England</h3>
+    <p>295 areas · average £331,918 (+0.6%)</p>
+  </div>
+
+  <div class="country-card">
+    <h3>Wales</h3>
+    <p>22 areas · average £217,754 (+2.5%)</p>
+  </div>
+
+  <div class="country-card">
+    <h3>Scotland</h3>
+    <p>32 areas · average £198,581 (+2.7%)</p>
+  </div>
+
+  <div class="country-card">
+    <h3>Northern Ireland</h3>
+    <p>11 areas · average £208,773 (+7.4%)</p>
+  </div>
+
+</div>
+<p>See the full list on the <a href="/areas.html">all areas page</a>.</p>
+
+<h2>What you'll find on this site</h2>
+<ul>
+  <li><strong>360 area pages</strong> — every local authority in the UK HPI, with monthly price history back to 1969 where available, property-type breakdowns, sales volumes and national comparisons.</li>
+  <li><strong>Rankings</strong> — the most expensive, most affordable and fastest-rising markets in the UK, updated monthly.</li>
+  <li><strong>Official data, transparent model</strong> — prices come from the UK House Price Index (HM Land Registry / ONS) and nothing else. The fair-value model is a published regression: its formula, coefficients and R² are disclosed in full on the methodology page. No forecasts, no sales pages.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+  <h3>What is the average house price in the UK?</h3>
+  <p>The UK average house price was £272,566 in October 2026, according to the UK House Price Index.</p>
+  <h3>Are UK house prices rising or falling?</h3>
+  <p>UK prices were +1.1% higher than a year earlier in October 2026. Of the 360 local authority areas covered, 242 saw annual price growth and 118 saw flat or falling prices.</p>
+  <h3>Where is the most expensive place to buy a house in the UK?</h3>
+  <p>The most expensive area in the UK HPI is Kensington and Chelsea at £1,141,355 (October 2026). See the rankings page for the full top 20.</p>
+  <h3>What is the UK House Price Index?</h3>
+  <p>The UK HPI is a monthly house price index calculated from completed residential sales registered with HM Land Registry. It is published by HM Land Registry in partnership with ONS and available under the Open Government Licence v3.0. Read more on our <a href="/methodology.html">methodology page</a>.</p>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 UK Housing Data. UK House Price Index data, published under the Open Government Licence v3.0.</p>
+    <nav>
+      <a href="/">Home</a> ·
+      <a href="/areas.html">All Areas</a> ·
+      <a href="/rankings/most-undervalued.html">Fair Value</a> ·
+      <a href="/rankings/most-expensive.html">Rankings</a> ·
+      <a href="/methodology.html">Methodology</a> ·
+      <a href="/about.html">About</a> ·
+      <a href="/contact.html">Contact</a>
+    </nav>
+
+    <nav class="data-network">
+      <span>Part of the</span> <a href="https://dataindp.com">DataINDP</a> data network
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>HM Land Registry / ONS UK House Price Index</strong>. Contains HM Land Registry and
+      ONS data &copy; Crown copyright and database rights, used under the
+      <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.
+      The UK HPI is published monthly by HM Land Registry in partnership with ONS.
+      This site is independent and not endorsed by HM Land Registry or ONS.<br>
+      Average prices are cash (non-seasonally adjusted) prices for residential properties sold each month.
+    </p>
+
+    <p class="footer-attribution">
+      UK HPI — <a href="https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads" target="_blank" rel="noopener">gov.uk/uk-house-price-index</a>
+      · Licence — <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">OGL v3.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

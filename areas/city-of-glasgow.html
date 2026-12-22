@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City of Glasgow House Prices — Average Property Prices &amp; Trends | UK Housing Data</title>
+  <meta name="description" content="Average house prices in City of Glasgow: the latest UK House Price Index data, October 2026. See price trends, property-type breakdown, sales volumes and how City of Glasgow compares with the rest of the UK.">
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://uk-housing.dataindp.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Scotland", "item": "https://uk-housing.dataindp.com/areas.html"},
+    {"@type": "ListItem", "position": 3, "name": "City of Glasgow"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is the average house price in City of Glasgow?",
+     "acceptedAnswer": {"@type": "Answer", "text": "The average house price in City of Glasgow was £198,297 in October 2026, according to the UK House Price Index. Annual change was +2.7%."}},
+    {"@type": "Question", "name": "Are house prices rising or falling in City of Glasgow?",
+     "acceptedAnswer": {"@type": "Answer", "text": "In October 2026, prices in City of Glasgow were +2.7% compared with a year earlier (rising at a 2.7% annual rate). Over five years, prices changed +23.3% in total."}},
+    {"@type": "Question", "name": "How does City of Glasgow compare with the UK average house price?",
+     "acceptedAnswer": {"@type": "Answer", "text": "At £198,297, City of Glasgow is 27.2% below the UK average of £272,566. It ranks 65th of 360 local authority areas in the UK HPI."}},
+    {"@type": "Question", "name": "How many homes were sold in City of Glasgow?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Over the latest twelve months of data, City of Glasgow recorded about 8,766 completed sales — roughly 730 a month. Sales counts for recent months are typically revised upward in later releases as further transactions are registered."}},
+    {"@type": "Question", "name": "Where does the City of Glasgow price data come from?",
+     "acceptedAnswer": {"@type": "Answer", "text": "From the UK House Price Index, published monthly by HM Land Registry in partnership with ONS and used under the Open Government Licence v3.0. It is based on completed property sales registered with HM Land Registry."}}
+  ]
+}
+</script>
+
+  <link rel="canonical" href="https://uk-housing.dataindp.com/areas/city-of-glasgow.html">
+  <meta property="og:title" content="City of Glasgow House Prices — Average Property Prices &amp; Trends | UK Housing Data">
+  <meta property="og:description" content="Average house prices in City of Glasgow: the latest UK House Price Index data, October 2026. See price trends, property-type breakdown, sales volumes and how City of Glasgow compares with the rest of the UK.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uk-housing.dataindp.com/areas/city-of-glasgow.html">
+  <meta property="og:site_name" content="UK Housing Data">
+  <meta property="og:image" content="https://uk-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "UK Housing Data",
+  "url": "https://uk-housing.dataindp.com",
+  "description": "UK house prices by local authority area: average prices, annual change, five-year trends and sales volumes from the UK House Price Index.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "UK Housing Data",
+    "url": "https://uk-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/static/style.css">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="/" class="logo">UK Housing Data</a>
+      <a href="https://dataindp.com" class="hub-btn">Go Data in DP ↗</a>
+    </div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/areas.html">All Areas</a>
+      <a href="/rankings/most-undervalued.html">Fair Value</a>
+      <a href="/rankings/most-expensive.html">Rankings</a>
+      <a href="/methodology.html">Methodology</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<nav class="breadcrumb"><a href="/">Home</a> › <a href="/areas.html">Scotland</a> › <span>City of Glasgow</span></nav>
+
+<article>
+<h1>City of Glasgow House Prices</h1>
+<p class="page-meta">UK House Price Index · updated October 2026</p>
+
+<section class="stat-cards">
+  <div class="stat-card"><div class="stat-label">Average price</div><div class="stat-value">£198,297</div><div class="stat-sub">October 2026</div></div>
+  <div class="stat-card"><div class="stat-label">Annual change</div><div class="stat-value up">+2.7%</div><div class="stat-sub">vs a year earlier</div></div>
+  <div class="stat-card"><div class="stat-label">5-year change</div><div class="stat-value up">+23.3%</div><div class="stat-sub">£160,808 → £198,297</div></div>
+  <div class="stat-card"><div class="stat-label">UK rank (price)</div><div class="stat-value">65th</div><div class="stat-sub">of 360 areas</div></div>
+</section>
+
+<section class="verdict-block verdict-na">
+  <h2>The Data Verdict: is City of Glasgow fairly priced?</h2>
+  <div class="verdict-banner">
+    <span class="verdict-badge verdict-na">N/A</span>
+    <span class="verdict-fv">Fair value gap: <strong>N/A</strong></span>
+  </div>
+  <p>Fair-value coverage currently reaches England and Wales, where matching rent and unemployment figures are published for every local authority, so a verdict for City of Glasgow is not available yet.</p>
+  <div class="stat-cards">
+    <div class="stat-card"><div class="stat-label">Median monthly rent</div><div class="stat-value">N/A</div><div class="stat-sub">ONS private rent</div></div>
+    <div class="stat-card"><div class="stat-label">Gross yield</div><div class="stat-value">N/A</div><div class="stat-sub">price ÷ annual rent</div></div>
+    <div class="stat-card"><div class="stat-label">Price-to-income</div><div class="stat-value">5.0×</div><div class="stat-sub">price ÷ FT median pay</div></div>
+    <div class="stat-card"><div class="stat-label">Market score</div><div class="stat-value">68 / 100</div><div class="stat-sub">yield·income·growth blend</div></div>
+  </div>
+  <p class="chart-note">Fair value is estimated from a cross-sectional regression of log prices on local full-time median pay (ASHE), median private rent (ONS) and the claimant rate, across England &amp; Wales local authorities. Positive gaps mean prices run ahead of fundamentals. Full formula, coefficients and R² on the <a href="/methodology.html">methodology page</a>.</p>
+</section>
+
+<h2>City of Glasgow price trend chart</h2>
+<p>Average monthly price for all property types in City of Glasgow, November 2016 – October 2026:</p>
+&lt;svg viewBox=&#34;0 0 760 280&#34; width=&#34;100%&#34; role=&#34;img&#34; aria-label=&#34;Average house price in recent 10 years&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;rect x=&#34;0&#34; y=&#34;0&#34; width=&#34;760&#34; height=&#34;280&#34; fill=&#34;#f8fafc&#34; rx=&#34;6&#34;/&gt;&lt;text x=&#34;8&#34; y=&#34;18&#34; font-size=&#34;12&#34; fill=&#34;#64748b&#34;&gt;£198k&lt;/text&gt;&lt;text x=&#34;8&#34; y=&#34;266&#34; font-size=&#34;12&#34; fill=&#34;#64748b&#34;&gt;£114k&lt;/text&gt;&lt;text x=&#34;698&#34; y=&#34;18&#34; font-size=&#34;12&#34; fill=&#34;#1a3d5c&#34; text-anchor=&#34;end&#34;&gt;£198,297&lt;/text&gt;&lt;text x=&#34;698&#34; y=&#34;266&#34; font-size=&#34;12&#34; fill=&#34;#64748b&#34; text-anchor=&#34;end&#34;&gt;Oct 2016 – Oct 2026&lt;/text&gt;&lt;polyline fill=&#34;none&#34; stroke=&#34;#1a3d5c&#34; stroke-width=&#34;2.5&#34; points=&#34;8.0,225.8 13.8,227.5 19.5,225.7 25.2,222.6 31.0,224.8 36.8,230.0 42.5,226.4 48.2,221.0 54.0,210.4 59.8,206.9 65.5,203.9 71.2,205.8 77.0,207.7 82.8,205.4 88.5,201.4 94.2,199.2 100.0,200.7 105.8,206.1 111.5,203.5 117.2,202.9 123.0,193.3 128.8,186.3 134.5,176.6 140.2,174.9 146.0,180.3 151.8,183.8 157.5,189.7 163.2,192.6 169.0,193.2 174.8,190.5 180.5,187.8 186.2,187.8 192.0,180.1 197.8,174.1 203.5,168.7 209.2,171.3 215.0,172.4 220.8,176.5 226.5,176.1 232.2,176.5 238.0,177.2 243.8,183.0 249.5,187.0 255.2,184.9 261.0,176.5 266.8,169.3 272.5,164.2 278.2,155.5 284.0,147.9 289.8,140.3 295.5,139.0 301.2,134.1 307.0,135.1 312.8,132.5 318.5,139.6 324.2,137.7 330.0,135.9 335.8,122.0 341.5,110.2 347.2,106.1 353.0,107.7 358.8,109.0 364.5,109.2 370.2,102.6 376.0,104.7 381.8,107.4 387.5,107.2 393.2,101.7 399.0,89.1 404.8,78.1 410.5,73.8 416.2,76.6 422.0,81.9 427.8,82.3 433.5,82.9 439.2,91.2 445.0,100.3 450.8,107.5 456.5,106.9 462.2,95.8 468.0,86.5 473.8,74.1 479.5,68.6 485.2,65.2 491.0,71.9 496.8,79.1 502.5,79.6 508.2,78.2 514.0,80.9 519.8,81.2 525.5,79.4 531.2,74.4 537.0,70.6 542.8,62.8 548.5,56.3 554.2,51.2 560.0,53.3 565.8,54.0 571.5,56.7 577.2,56.0 583.0,55.0 588.8,52.1 594.5,47.6 600.2,45.0 606.0,41.0 611.8,34.8 617.5,29.0 623.2,23.6 629.0,23.4 634.8,21.2 640.5,28.3 646.2,33.3 652.0,40.7 657.8,39.6 663.5,37.0 669.2,27.2 675.0,22.0 680.8,18.3 686.5,16.9 692.2,15.7 698.0,10.0&#34;/&gt;&lt;/svg&gt;
+<p class="chart-note">Source: UK House Price Index (HM Land Registry / ONS). Cash prices, not seasonally adjusted.</p>
+
+<h2>What's happening in the City of Glasgow housing market</h2>
+The average house price in City of Glasgow was <strong>£198,297</strong> in October 2026, according to the UK House Price Index — rising at a 2.7% annual rate. It sits in Scotland, where the UK HPI average was £198,581 the same month.
+Prices in City of Glasgow have been rising at a 2.7% annual rate. Over five years the average moved +23.3% in total, from £160,808 to £198,297. The series peaked at £198,297 in October 2026. That mix of annual and five-year change describes a <strong>booming</strong> market.
+Nationally, City of Glasgow is 27.2% below the UK average of £272,566. It ranks 65th of 360 local authority areas in the UK HPI by average price.
+
+<h3>Property types in City of Glasgow</h3>
+<p>Average prices by property type in October 2026 (360 areas reporting this month):</p>
+<table class="data-table">
+  <thead><tr><th>Property type</th><th>Average price</th><th>5-year change</th></tr></thead>
+  <tbody>
+  
+  <tr><td>Detached</td><td>£521,956</td><td class="up">+32.3%</td></tr>
+  
+  <tr><td>Semi-detached</td><td>£313,053</td><td class="up">+32.5%</td></tr>
+  
+  <tr><td>Terraced</td><td>£256,453</td><td class="up">+31.6%</td></tr>
+  
+  <tr><td>Flat/maisonette</td><td>£166,222</td><td class="up">+19.8%</td></tr>
+  
+  </tbody>
+</table>
+
+<h3>Sales volumes in City of Glasgow</h3>
+Over the latest twelve months of data, City of Glasgow recorded about <strong>8,766 completed sales</strong> — roughly 730 a month. Sales counts for recent months are typically revised upward in later releases as further transactions are registered.
+<p class="chart-note">Sales volume counts completed sales registered with HM Land Registry during the month. Recent months are typically revised upwards as registrations arrive.</p>
+
+<h3>How City of Glasgow compares</h3>
+<ul>
+  <li><strong>Versus the UK:</strong> 27.2% below the UK average of £272,566.</li>
+  <li><strong>Versus Scotland:</strong> in line with the UK average of £198,581.</li>
+  <li><strong>Price rank:</strong> 65th of 360 local authority areas covered by the UK HPI.</li>
+  <li><strong>Record high:</strong> average prices peaked at £198,297 in October 2026</li>
+</ul>
+
+<h2>Frequently asked questions about City of Glasgow house prices</h2>
+<div class="faq">
+  <h3>What is the average house price in City of Glasgow?</h3>
+  <p>The average house price in City of Glasgow was <strong>£198,297</strong> in October 2026, according to the UK House Price Index. Annual change was +2.7%.</p>
+  <h3>Are house prices rising or falling in City of Glasgow?</h3>
+  <p>In October 2026, prices were +2.7% compared with a year earlier (rising at a 2.7% annual rate). Over five years, prices changed +23.3% in total — from £160,808 to £198,297.</p>
+  <h3>How does City of Glasgow compare with the UK average?</h3>
+  <p>At £198,297, City of Glasgow is 27.2% below the UK average of £272,566.</p>
+  <h3>How many homes were sold in City of Glasgow?</h3>
+  <p>Over the latest twelve months of data, City of Glasgow recorded about 8,766 completed sales — roughly 730 a month. Sales counts for recent months are typically revised upward in later releases as further transactions are registered.</p>
+  <h3>Where does this data come from?</h3>
+  <p>From the UK House Price Index, published monthly by HM Land Registry in partnership with ONS and used under the Open Government Licence v3.0. It is based on completed property sales registered with HM Land Registry. See our <a href="/methodology.html">methodology page</a> for details.</p>
+</div>
+
+<h2>Explore more areas</h2>
+<p>More local authority areas with UK HPI data:</p>
+<ul class="link-list">
+
+  <li><a href="/areas/city-of-edinburgh.html">City of Edinburgh house prices</a> — £304,833 (+3.1%)</li>
+
+  <li><a href="/areas/east-lothian.html">East Lothian house prices</a> — £300,090 (+3.6%)</li>
+
+  <li><a href="/areas/east-renfrewshire.html">East Renfrewshire house prices</a> — £298,226 (+0.3%)</li>
+
+  <li><a href="/areas/midlothian.html">Midlothian house prices</a> — £287,535 (+0.8%)</li>
+
+  <li><a href="/areas/east-dunbartonshire.html">East Dunbartonshire house prices</a> — £274,212 (+1.0%)</li>
+
+</ul>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 UK Housing Data. UK House Price Index data, published under the Open Government Licence v3.0.</p>
+    <nav>
+      <a href="/">Home</a> ·
+      <a href="/areas.html">All Areas</a> ·
+      <a href="/rankings/most-undervalued.html">Fair Value</a> ·
+      <a href="/rankings/most-expensive.html">Rankings</a> ·
+      <a href="/methodology.html">Methodology</a> ·
+      <a href="/about.html">About</a> ·
+      <a href="/contact.html">Contact</a>
+    </nav>
+
+    <nav class="data-network">
+      <span>Part of the</span> <a href="https://dataindp.com">DataINDP</a> data network
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>HM Land Registry / ONS UK House Price Index</strong>. Contains HM Land Registry and
+      ONS data &copy; Crown copyright and database rights, used under the
+      <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.
+      The UK HPI is published monthly by HM Land Registry in partnership with ONS.
+      This site is independent and not endorsed by HM Land Registry or ONS.<br>
+      Average prices are cash (non-seasonally adjusted) prices for residential properties sold each month.
+    </p>
+
+    <p class="footer-attribution">
+      UK HPI — <a href="https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads" target="_blank" rel="noopener">gov.uk/uk-house-price-index</a>
+      · Licence — <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">OGL v3.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

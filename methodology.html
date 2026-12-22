@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Methodology — How We Use the UK House Price Index | UK Housing Data</title>
+  <meta name="description" content="How this site processes the UK House Price Index: data sources, calculations, limitations and licensing under the Open Government Licence v3.0.">
+  
+  <link rel="canonical" href="https://uk-housing.dataindp.com/methodology.html">
+  <meta property="og:title" content="Methodology — How We Use the UK House Price Index | UK Housing Data">
+  <meta property="og:description" content="How this site processes the UK House Price Index: data sources, calculations, limitations and licensing under the Open Government Licence v3.0.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uk-housing.dataindp.com/methodology.html">
+  <meta property="og:site_name" content="UK Housing Data">
+  <meta property="og:image" content="https://uk-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "UK Housing Data",
+  "url": "https://uk-housing.dataindp.com",
+  "description": "UK house prices by local authority area: average prices, annual change, five-year trends and sales volumes from the UK House Price Index.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "UK Housing Data",
+    "url": "https://uk-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/static/style.css">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="/" class="logo">UK Housing Data</a>
+      <a href="https://dataindp.com" class="hub-btn">Go Data in DP ↗</a>
+    </div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/areas.html">All Areas</a>
+      <a href="/rankings/most-undervalued.html">Fair Value</a>
+      <a href="/rankings/most-expensive.html">Rankings</a>
+      <a href="/methodology.html">Methodology</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<nav class="breadcrumb"><a href="/">Home</a> › <span>Methodology</span></nav>
+<h1>Methodology</h1>
+<p class="page-meta">Last updated 2026-12-22</p>
+
+<h2>Data source</h2>
+<p>All price and sales data on this site comes from a single source: the <strong>UK House Price Index (UK HPI)</strong>, published monthly by <strong>HM Land Registry in partnership with the Office for National Statistics (ONS)</strong>. We download the official UK HPI full file and process it locally.</p>
+<p>The UK HPI tracks residential property prices from completed sales registered with HM Land Registry. It is designated as a National Statistic and is published under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="noopener">Open Government Licence v3.0 (OGL)</a>.</p>
+<p><strong>Licence notice:</strong> This site uses UK House Price Index data. Contains HM Land Registry and ONS data &copy; Crown copyright and database rights, used under the Open Government Licence v3.0. This site is independent and is not endorsed by HM Land Registry or ONS.</p>
+
+<h2>What we calculate</h2>
+<ul>
+  <li><strong>Average price</strong> — the UK HPI's average price for all property types (cash, non-seasonally adjusted) for the latest published month.</li>
+  <li><strong>Annual change</strong> — the UK HPI's own 12-month percentage change figure, as published.</li>
+  <li><strong>5-year change</strong> — percentage change between the average price five calendar years before the latest month and the latest month, computed from the same series.</li>
+  <li><strong>Property-type breakdown</strong> — published average prices for detached, semi-detached, terraced houses and flats/maisonettes.</li>
+  <li><strong>Sales volumes</strong> — published counts of registered completions per month.</li>
+  <li><strong>Rankings</strong> — areas ranked by their latest average price across all 360 local authority areas in the UK HPI.</li>
+</ul>
+
+
+<h2>The fair-value model</h2>
+<p>A price alone tells you what a home costs, not whether it is worth it. So alongside the official index we estimate what each area <em>should</em> cost given its fundamentals, and report the gap. The model is one cross-sectional regression across 315 England &amp; Wales local authority areas (Scotland and Northern Ireland lack matching rent and unemployment coverage and are shown as N/A):</p>
+<p><code>log(price) = b0 + b1·log(median full-time pay) + b2·log(median monthly rent) + b3·claimant rate</code></p>
+<p>Fitted coefficients (2026-12-22):</p>
+<ul>
+  <li><strong>b0 (intercept)</strong> = 0.31</li>
+  <li><strong>b1 (pay elasticity)</strong> = 0.570 — a 10% rise in local full-time median pay maps to roughly a 5.7% rise in prices</li>
+  <li><strong>b2 (rent elasticity)</strong> = 0.926 — a 10% rise in local median rent maps to roughly a 9.3% rise in prices</li>
+  <li><strong>b3 (unemployment)</strong> = -0.0583 per percentage point of claimant rate — weaker local labour markets press prices down</li>
+</ul>
+<p>The model explains <strong>R² = 0.926</strong> of the variation in log prices across areas. Each area's residual — the percentage by which actual prices sit above or below model value — is its <strong>fair value gap</strong>. We call an area <strong>overvalued</strong> when the gap exceeds +15%, <strong>undervalued</strong> below −15%, and <strong>fairly valued</strong> within ±15% of model value.</p>
+<p><strong>Inputs and licensing:</strong> prices from the UK House Price Index (HM Land Registry / ONS); median full-time pay from the ONS Annual Survey of Hours and Earnings (ASHE, via Nomis); median private rents from the ONS private rental market statistics; claimant rates from the DWP via Nomis. All are Crown copyright, used under the Open Government Licence v3.0. The fair value gap is a statistical model of area-level averages — not a valuation of any individual property, and not investment advice.</p>
+
+
+<h2>Geographic coverage</h2>
+<p>We publish pages for each <strong>local authority area</strong> in the UK HPI — unitary authorities, non-metropolitan districts, metropolitan boroughs, London boroughs, Scottish council areas and Northern Irish districts — plus nation-level summaries (England, Wales, Scotland, Northern Ireland). The UK HPI covers all four UK nations.</p>
+
+<h2>Known limitations</h2>
+<ul>
+  <li><strong>Publication lag.</strong> The UK HPI is published about two months after the reference month, so "latest" prices are typically October 2026.</li>
+  <li><strong>Revisions.</strong> Sales volumes and, less often, prices for recent months are revised in later releases as further sales are registered.</li>
+  <li><strong>Cash prices, not adjusted.</strong> Prices shown are non-seasonally adjusted cash prices; month-to-month moves in low-volume areas can be noisy. Annual (12-month) changes are steadier.</li>
+  <li><strong>Averages, not medians.</strong> The UK HPI reports average prices; a small number of very expensive sales can influence them in small areas.</li>
+  <li><strong>Index, not a price promise.</strong> The UK HPI measures price change for registered sales; it is not a valuation of any individual property.</li>
+</ul>
+
+<h2>How we keep it current</h2>
+<p>The pipeline re-downloads the latest UK HPI full file each night and regenerates every page, so rankings, trends and narratives stay in step with the official monthly release. When a month's release is late, the previous month's file is used until the new one appears.</p>
+
+<h2>Privacy and analytics</h2>
+<p>This site uses Google Analytics (standard gtag.js) and serves Google AdSense advertising. See our <a href="/privacy.html">privacy page</a>. We set no first-party cookies beyond what those services use.</p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 UK Housing Data. UK House Price Index data, published under the Open Government Licence v3.0.</p>
+    <nav>
+      <a href="/">Home</a> ·
+      <a href="/areas.html">All Areas</a> ·
+      <a href="/rankings/most-undervalued.html">Fair Value</a> ·
+      <a href="/rankings/most-expensive.html">Rankings</a> ·
+      <a href="/methodology.html">Methodology</a> ·
+      <a href="/about.html">About</a> ·
+      <a href="/contact.html">Contact</a>
+    </nav>
+
+    <nav class="data-network">
+      <span>Part of the</span> <a href="https://dataindp.com">DataINDP</a> data network
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>HM Land Registry / ONS UK House Price Index</strong>. Contains HM Land Registry and
+      ONS data &copy; Crown copyright and database rights, used under the
+      <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.
+      The UK HPI is published monthly by HM Land Registry in partnership with ONS.
+      This site is independent and not endorsed by HM Land Registry or ONS.<br>
+      Average prices are cash (non-seasonally adjusted) prices for residential properties sold each month.
+    </p>
+
+    <p class="footer-attribution">
+      UK HPI — <a href="https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads" target="_blank" rel="noopener">gov.uk/uk-house-price-index</a>
+      · Licence — <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">OGL v3.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

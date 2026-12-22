@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belfast House Prices — Average Property Prices &amp; Trends | UK Housing Data</title>
+  <meta name="description" content="Average house prices in Belfast: the latest UK House Price Index data, October 2026. See price trends, property-type breakdown, sales volumes and how Belfast compares with the rest of the UK.">
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://uk-housing.dataindp.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Northern Ireland", "item": "https://uk-housing.dataindp.com/areas.html"},
+    {"@type": "ListItem", "position": 3, "name": "Belfast"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is the average house price in Belfast?",
+     "acceptedAnswer": {"@type": "Answer", "text": "The average house price in Belfast was £191,127 in October 2026, according to the UK House Price Index. Annual change was +7.5%."}},
+    {"@type": "Question", "name": "Are house prices rising or falling in Belfast?",
+     "acceptedAnswer": {"@type": "Answer", "text": "In October 2026, prices in Belfast were +7.5% compared with a year earlier (rising at a 7.5% annual rate). Over five years, prices changed +36.9% in total."}},
+    {"@type": "Question", "name": "How does Belfast compare with the UK average house price?",
+     "acceptedAnswer": {"@type": "Answer", "text": "At £191,127, Belfast is 29.9% below the UK average of £272,566. It ranks 53rd of 360 local authority areas in the UK HPI."}},
+    {"@type": "Question", "name": "How many homes were sold in Belfast?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Over the latest twelve months of data, Belfast recorded about 3,984 completed sales — roughly 332 a month. Sales counts for recent months are typically revised upward in later releases as further transactions are registered."}},
+    {"@type": "Question", "name": "Where does the Belfast price data come from?",
+     "acceptedAnswer": {"@type": "Answer", "text": "From the UK House Price Index, published monthly by HM Land Registry in partnership with ONS and used under the Open Government Licence v3.0. It is based on completed property sales registered with HM Land Registry."}}
+  ]
+}
+</script>
+
+  <link rel="canonical" href="https://uk-housing.dataindp.com/areas/belfast.html">
+  <meta property="og:title" content="Belfast House Prices — Average Property Prices &amp; Trends | UK Housing Data">
+  <meta property="og:description" content="Average house prices in Belfast: the latest UK House Price Index data, October 2026. See price trends, property-type breakdown, sales volumes and how Belfast compares with the rest of the UK.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uk-housing.dataindp.com/areas/belfast.html">
+  <meta property="og:site_name" content="UK Housing Data">
+  <meta property="og:image" content="https://uk-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "UK Housing Data",
+  "url": "https://uk-housing.dataindp.com",
+  "description": "UK house prices by local authority area: average prices, annual change, five-year trends and sales volumes from the UK House Price Index.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "UK Housing Data",
+    "url": "https://uk-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/static/style.css">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="/" class="logo">UK Housing Data</a>
+      <a href="https://dataindp.com" class="hub-btn">Go Data in DP ↗</a>
+    </div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/areas.html">All Areas</a>
+      <a href="/rankings/most-undervalued.html">Fair Value</a>
+      <a href="/rankings/most-expensive.html">Rankings</a>
+      <a href="/methodology.html">Methodology</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<nav class="breadcrumb"><a href="/">Home</a> › <a href="/areas.html">Northern Ireland</a> › <span>Belfast</span></nav>
+
+<article>
+<h1>Belfast House Prices</h1>
+<p class="page-meta">UK House Price Index · updated October 2026</p>
+
+<section class="stat-cards">
+  <div class="stat-card"><div class="stat-label">Average price</div><div class="stat-value">£191,127</div><div class="stat-sub">October 2026</div></div>
+  <div class="stat-card"><div class="stat-label">Annual change</div><div class="stat-value up">+7.5%</div><div class="stat-sub">vs a year earlier</div></div>
+  <div class="stat-card"><div class="stat-label">5-year change</div><div class="stat-value up">+36.9%</div><div class="stat-sub">£139,649 → £191,127</div></div>
+  <div class="stat-card"><div class="stat-label">UK rank (price)</div><div class="stat-value">53rd</div><div class="stat-sub">of 360 areas</div></div>
+</section>
+
+<section class="verdict-block verdict-na">
+  <h2>The Data Verdict: is Belfast fairly priced?</h2>
+  <div class="verdict-banner">
+    <span class="verdict-badge verdict-na">N/A</span>
+    <span class="verdict-fv">Fair value gap: <strong>N/A</strong></span>
+  </div>
+  <p>Fair-value coverage currently reaches England and Wales, where matching rent and unemployment figures are published for every local authority, so a verdict for Belfast is not available yet.</p>
+  <div class="stat-cards">
+    <div class="stat-card"><div class="stat-label">Median monthly rent</div><div class="stat-value">N/A</div><div class="stat-sub">ONS private rent</div></div>
+    <div class="stat-card"><div class="stat-label">Gross yield</div><div class="stat-value">N/A</div><div class="stat-sub">price ÷ annual rent</div></div>
+    <div class="stat-card"><div class="stat-label">Price-to-income</div><div class="stat-value">N/A</div><div class="stat-sub">price ÷ FT median pay</div></div>
+    <div class="stat-card"><div class="stat-label">Market score</div><div class="stat-value">76 / 100</div><div class="stat-sub">yield·income·growth blend</div></div>
+  </div>
+  <p class="chart-note">Fair value is estimated from a cross-sectional regression of log prices on local full-time median pay (ASHE), median private rent (ONS) and the claimant rate, across England &amp; Wales local authorities. Positive gaps mean prices run ahead of fundamentals. Full formula, coefficients and R² on the <a href="/methodology.html">methodology page</a>.</p>
+</section>
+
+<h2>Belfast price trend chart</h2>
+<p>Average monthly price for all property types in Belfast, November 2016 – October 2026:</p>
+&lt;svg viewBox=&#34;0 0 760 280&#34; width=&#34;100%&#34; role=&#34;img&#34; aria-label=&#34;Average house price in recent 10 years&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;rect x=&#34;0&#34; y=&#34;0&#34; width=&#34;760&#34; height=&#34;280&#34; fill=&#34;#f8fafc&#34; rx=&#34;6&#34;/&gt;&lt;text x=&#34;8&#34; y=&#34;18&#34; font-size=&#34;12&#34; fill=&#34;#64748b&#34;&gt;£191k&lt;/text&gt;&lt;text x=&#34;8&#34; y=&#34;266&#34; font-size=&#34;12&#34; fill=&#34;#64748b&#34;&gt;£110k&lt;/text&gt;&lt;text x=&#34;698&#34; y=&#34;18&#34; font-size=&#34;12&#34; fill=&#34;#1a3d5c&#34; text-anchor=&#34;end&#34;&gt;£191,127&lt;/text&gt;&lt;text x=&#34;698&#34; y=&#34;266&#34; font-size=&#34;12&#34; fill=&#34;#64748b&#34; text-anchor=&#34;end&#34;&gt;Oct 2016 – Oct 2026&lt;/text&gt;&lt;polyline fill=&#34;none&#34; stroke=&#34;#1a3d5c&#34; stroke-width=&#34;2.5&#34; points=&#34;8.0,224.8 13.8,224.8 19.5,224.8 25.2,230.0 31.0,230.0 36.8,230.0 42.5,222.4 48.2,222.4 54.0,222.4 59.8,215.8 65.5,215.8 71.2,215.8 77.0,217.4 82.8,217.4 88.5,217.4 94.2,214.7 100.0,214.7 105.8,214.7 111.5,208.8 117.2,208.8 123.0,208.8 128.8,199.6 134.5,199.6 140.2,199.6 146.0,192.8 151.8,192.8 157.5,192.8 163.2,199.9 169.0,199.9 174.8,199.9 180.5,196.8 186.2,196.8 192.0,196.8 197.8,187.2 203.5,187.2 209.2,187.2 215.0,191.1 220.8,191.1 226.5,191.1 232.2,185.6 238.0,185.6 243.8,185.6 249.5,182.4 255.2,182.4 261.0,182.4 266.8,178.6 272.5,178.6 278.2,178.6 284.0,168.3 289.8,168.3 295.5,168.3 301.2,163.6 307.0,163.6 312.8,163.6 318.5,154.6 324.2,154.6 330.0,154.6 335.8,144.3 341.5,144.3 347.2,144.3 353.0,150.2 358.8,150.2 364.5,150.2 370.2,138.7 376.0,138.7 381.8,138.7 387.5,129.1 393.2,129.1 399.0,129.1 404.8,110.0 410.5,110.0 416.2,110.0 422.0,117.2 427.8,117.2 433.5,117.2 439.2,123.7 445.0,123.7 450.8,123.7 456.5,124.8 462.2,124.8 468.0,124.8 473.8,104.2 479.5,104.2 485.2,104.2 491.0,113.2 496.8,113.2 502.5,113.2 508.2,108.6 514.0,108.6 519.8,108.6 525.5,99.1 531.2,99.1 537.0,99.1 542.8,75.0 548.5,75.0 554.2,75.0 560.0,69.4 565.8,69.4 571.5,69.4 577.2,67.4 583.0,67.4 588.8,67.4 594.5,63.2 600.2,63.2 606.0,63.2 611.8,46.4 617.5,46.4 623.2,46.4 629.0,43.6 634.8,43.6 640.5,43.6 646.2,36.4 652.0,36.4 657.8,36.4 663.5,26.2 669.2,26.2 675.0,26.2 680.8,10.0 686.5,10.0 692.2,10.0 698.0,10.0&#34;/&gt;&lt;/svg&gt;
+<p class="chart-note">Source: UK House Price Index (HM Land Registry / ONS). Cash prices, not seasonally adjusted.</p>
+
+<h2>What's happening in the Belfast housing market</h2>
+The average house price in Belfast was <strong>£191,127</strong> in October 2026, according to the UK House Price Index — rising at a 7.5% annual rate. It sits in Northern Ireland, where the UK HPI average was £208,773 the same month.
+Prices in Belfast have been rising at a 7.5% annual rate. Over five years the average moved +36.9% in total, from £139,649 to £191,127. The series peaked at £201,368 in July 2007. That mix of annual and five-year change describes a <strong>booming</strong> market.
+Nationally, Belfast is 29.9% below the UK average of £272,566. It ranks 53rd of 360 local authority areas in the UK HPI by average price.
+
+<h3>Property types in Belfast</h3>
+<p>Average prices by property type in October 2026 (360 areas reporting this month):</p>
+<table class="data-table">
+  <thead><tr><th>Property type</th><th>Average price</th><th>5-year change</th></tr></thead>
+  <tbody>
+  
+  <tr><td>Detached</td><td>N/A</td><td class="down">N/A</td></tr>
+  
+  <tr><td>Semi-detached</td><td>N/A</td><td class="down">N/A</td></tr>
+  
+  <tr><td>Terraced</td><td>N/A</td><td class="down">N/A</td></tr>
+  
+  <tr><td>Flat/maisonette</td><td>N/A</td><td class="down">N/A</td></tr>
+  
+  </tbody>
+</table>
+
+<h3>Sales volumes in Belfast</h3>
+Over the latest twelve months of data, Belfast recorded about <strong>3,984 completed sales</strong> — roughly 332 a month. Sales counts for recent months are typically revised upward in later releases as further transactions are registered.
+<p class="chart-note">Sales volume counts completed sales registered with HM Land Registry during the month. Recent months are typically revised upwards as registrations arrive.</p>
+
+<h3>How Belfast compares</h3>
+<ul>
+  <li><strong>Versus the UK:</strong> 29.9% below the UK average of £272,566.</li>
+  <li><strong>Versus Northern Ireland:</strong> 8.5% below the UK average of £208,773.</li>
+  <li><strong>Price rank:</strong> 53rd of 360 local authority areas covered by the UK HPI.</li>
+  <li><strong>Record high:</strong> average prices peaked at £201,368 in July 2007</li>
+</ul>
+
+<h2>Frequently asked questions about Belfast house prices</h2>
+<div class="faq">
+  <h3>What is the average house price in Belfast?</h3>
+  <p>The average house price in Belfast was <strong>£191,127</strong> in October 2026, according to the UK House Price Index. Annual change was +7.5%.</p>
+  <h3>Are house prices rising or falling in Belfast?</h3>
+  <p>In October 2026, prices were +7.5% compared with a year earlier (rising at a 7.5% annual rate). Over five years, prices changed +36.9% in total — from £139,649 to £191,127.</p>
+  <h3>How does Belfast compare with the UK average?</h3>
+  <p>At £191,127, Belfast is 29.9% below the UK average of £272,566.</p>
+  <h3>How many homes were sold in Belfast?</h3>
+  <p>Over the latest twelve months of data, Belfast recorded about 3,984 completed sales — roughly 332 a month. Sales counts for recent months are typically revised upward in later releases as further transactions are registered.</p>
+  <h3>Where does this data come from?</h3>
+  <p>From the UK House Price Index, published monthly by HM Land Registry in partnership with ONS and used under the Open Government Licence v3.0. It is based on completed property sales registered with HM Land Registry. See our <a href="/methodology.html">methodology page</a> for details.</p>
+</div>
+
+<h2>Explore more areas</h2>
+<p>More local authority areas with UK HPI data:</p>
+<ul class="link-list">
+
+  <li><a href="/areas/lisburn-and-castlereagh.html">Lisburn and Castlereagh house prices</a> — £244,983 (+8.5%)</li>
+
+  <li><a href="/areas/ards-and-north-down.html">Ards and North Down house prices</a> — £230,467 (+3.4%)</li>
+
+  <li><a href="/areas/newry-mourne-and-down.html">Newry Mourne and Down house prices</a> — £228,504 (+9.7%)</li>
+
+  <li><a href="/areas/causeway-coast-and-glens.html">Causeway Coast and Glens house prices</a> — £221,580 (+6.9%)</li>
+
+  <li><a href="/areas/antrim-and-newtownabbey.html">Antrim and Newtownabbey house prices</a> — £210,688 (+7.5%)</li>
+
+</ul>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 UK Housing Data. UK House Price Index data, published under the Open Government Licence v3.0.</p>
+    <nav>
+      <a href="/">Home</a> ·
+      <a href="/areas.html">All Areas</a> ·
+      <a href="/rankings/most-undervalued.html">Fair Value</a> ·
+      <a href="/rankings/most-expensive.html">Rankings</a> ·
+      <a href="/methodology.html">Methodology</a> ·
+      <a href="/about.html">About</a> ·
+      <a href="/contact.html">Contact</a>
+    </nav>
+
+    <nav class="data-network">
+      <span>Part of the</span> <a href="https://dataindp.com">DataINDP</a> data network
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>HM Land Registry / ONS UK House Price Index</strong>. Contains HM Land Registry and
+      ONS data &copy; Crown copyright and database rights, used under the
+      <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.
+      The UK HPI is published monthly by HM Land Registry in partnership with ONS.
+      This site is independent and not endorsed by HM Land Registry or ONS.<br>
+      Average prices are cash (non-seasonally adjusted) prices for residential properties sold each month.
+    </p>
+
+    <p class="footer-attribution">
+      UK HPI — <a href="https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads" target="_blank" rel="noopener">gov.uk/uk-house-price-index</a>
+      · Licence — <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">OGL v3.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
