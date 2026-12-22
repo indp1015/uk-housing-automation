@@ -110,6 +110,16 @@
 </ul>
 <p><strong>Rent burden</strong>, shown on each area page, is annual median private rent divided by local full-time median pay × 100 — the share of pay a typical rent takes. It is a display metric and not part of the Market Score (it overlaps heavily with income-to-price).</p>
 
+<h2>Energy upgrade opportunity (EPC)</h2>
+<p>Each area page also shows the local <strong>Energy Performance Certificate (EPC)</strong> picture, from the Ministry of Housing, Communities &amp; Local Government's annual <a href="https://www.gov.uk/government/statistical-data-sets/live-tables-on-energy-performance-of-new-and-existing-dwellings-in-england-and-wales-annual" rel="noopener">live tables LT_1 and LT_2</a> (latest publication: financial year ending 2026):</p>
+<ul>
+  <li><strong>Median EPC rating</strong> — the middle dwelling's energy efficiency score on the 0–100 SAP scale, shown with its A–G band (69 = Band C, 68 = Band D).</li>
+  <li><strong>Share at Band C or above</strong> — how much of the local stock already meets the government's 2035 efficiency ambition.</li>
+  <li><strong>Below Band C ("headroom")</strong> — the remainder. This is deliberately framed as an <em>opportunity</em>: no UK letting ban on inefficient homes exists yet, and retrofitting toward Band C (insulation, glazing, heat pumps — subsidised by ECO4 and the Boiler Upgrade Scheme) cuts bills and typically adds value at sale. The <a href="./rankings/upgrade-opportunity.html">upgrade opportunity ranking</a> lists the areas with the largest headroom.</li>
+</ul>
+<p>This is the mirror image of our <a href="https://france-housing.dataindp.com/methodology.html" rel="noopener">France site</a>, where the same statistic is a <em>regulatory risk</em>: France progressively bans letting F- and G-rated homes (G from 2025, F from 2028), so the DPE "passoire thermique" share there is a liability, not an opportunity. Same underlying physics, opposite investment story.</p>
+<p>The EPC metrics are <strong>display-only and deliberately excluded from the Market Score</strong>: the live tables cover England and Wales only, and adding an E&W-only axis would re-normalize every Scottish area's score. <strong>Licensing:</strong> Crown copyright, Open Government Licence v3.0. <strong>Limitations:</strong> the tables aggregate certificates lodged since 2008 for dwellings rated under the current methodology; Scotland (its own register) and Northern Ireland show N/A; and certificate-level "potential" ratings — the as-if-improved score — sit behind MHCLG's authenticated API and are not machine-collectable here, so headroom is measured against Band C rather than each home's maximum potential.</p>
+
 
 <h2>The fair-value model</h2>
 <p>A price alone tells you what a home costs, not whether it is worth it. So alongside the official index we estimate what each area <em>should</em> cost given its fundamentals, and report the gap. The model is one cross-sectional regression across 315 England &amp; Wales local authority areas (Scotland and Northern Ireland lack matching rent and unemployment coverage and are shown as N/A):</p>
