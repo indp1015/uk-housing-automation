@@ -54,6 +54,7 @@
       <a href="./">Home</a>
       <a href="./areas.html">All Areas</a>
       <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/best-market-score.html">Market Score</a>
       <a href="./rankings/most-expensive.html">Rankings</a>
       <a href="./methodology.html">Methodology</a>
       <a href="./about.html">About</a>
@@ -68,7 +69,7 @@
 
 <nav class="breadcrumb"><a href="./">Home</a> › <span>Methodology</span></nav>
 <h1>Methodology</h1>
-<p class="page-meta">Last updated 2026-12-22</p>
+<p class="page-meta">Last updated 2026-12-23</p>
 
 <h2>Data source</h2>
 <p>All price and sales data on this site comes from a single source: the <strong>UK House Price Index (UK HPI)</strong>, published monthly by <strong>HM Land Registry in partnership with the Office for National Statistics (ONS)</strong>. We download the official UK HPI full file and process it locally.</p>
@@ -84,6 +85,30 @@
   <li><strong>Sales volumes</strong> — published counts of registered completions per month.</li>
   <li><strong>Rankings</strong> — areas ranked by their latest average price across all 360 local authority areas in the UK HPI.</li>
 </ul>
+
+<h2>The Market Score (v2)</h2>
+<p>Price tells you what an area costs; the <strong>Market Score</strong> rates how attractive its housing market looks overall. Each area's metrics are converted to percentiles across all 360 areas, then combined into one 0–100 score using these seven axes:</p>
+<table class="data-table">
+  <thead><tr><th>Axis</th><th>Weight</th><th>Direction</th><th>Source</th></tr></thead>
+  <tbody>
+  <tr><td>Gross rental yield</td><td>30</td><td>higher is better</td><td>ONS private rent + UK HPI</td></tr>
+  <tr><td>Income-to-price (affordability)</td><td>20</td><td>higher is better</td><td>ASHE (Nomis) + UK HPI</td></tr>
+  <tr><td>12-month price growth</td><td>15</td><td>higher is better</td><td>UK HPI</td></tr>
+  <tr><td>Sales volume (latest month)</td><td>10</td><td>higher is better</td><td>UK HPI</td></tr>
+  <tr><td>Claimant rate</td><td>10</td><td>lower is better</td><td>DWP (Nomis)</td></tr>
+  <tr><td>EV chargers per 100k residents</td><td>10</td><td>higher is better</td><td>DfT EVCI0102</td></tr>
+  <tr><td>Life expectancy at birth</td><td>5</td><td>higher is better</td><td>ONS</td></tr>
+  </tbody>
+</table>
+<p>When an area lacks a metric (for example, Scotland and Northern Ireland have no ONS private-rent coverage), that axis is dropped and the remaining weights are re-normalized so scores stay comparable. Each axis is ranked across the areas that have data; a single area with data scores a neutral 50 on that axis.</p>
+
+<h2>Quality-of-life metrics</h2>
+<p>Two newer official sources feed the Market Score and the "Living in" section on each area page:</p>
+<ul>
+  <li><strong>EV chargers per 100,000 residents</strong> — the Department for Transport's quarterly <a href="https://www.gov.uk/government/statistical-data-sets/electric-vehicle-charging-infrastructure-statistics-data-tables-evci" rel="noopener">EV charging infrastructure statistics (EVCI0102)</a>. DfT publishes total and rapid (50kW+) chargers per local authority, both raw and per 100,000 people, calculated on ONS mid-year population estimates. This is an official statistic in development: chargepoint operators occasionally correct historical errors, which can make quarter-on-quarter counts fall. Crown copyright, OGL v3.0.</li>
+  <li><strong>Life expectancy at birth</strong> — the ONS <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/lifeexpectancyforlocalareasoftheuk" rel="noopener">life expectancy for local areas of the UK</a> dataset, 3-year rolling periods. Because the ONS publishes male and female figures separately, we show their average; the latest period is provisional but the 3-year average keeps it stable. Crown copyright, OGL v3.0.</li>
+</ul>
+<p><strong>Rent burden</strong>, shown on each area page, is annual median private rent divided by local full-time median pay × 100 — the share of pay a typical rent takes. It is a display metric and not part of the Market Score (it overlaps heavily with income-to-price).</p>
 
 
 <h2>The fair-value model</h2>
@@ -127,6 +152,7 @@
       <a href="./">Home</a>
       <a href="./areas.html">All Areas</a>
       <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/best-market-score.html">Market Score</a>
       <a href="./rankings/most-expensive.html">Rankings</a>
       <a href="./methodology.html">Methodology</a>
       <a href="./about.html">About</a>
