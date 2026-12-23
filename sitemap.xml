@@ -36,6 +36,10 @@
 
   <url><loc>https://uk-housing.dataindp.com/terms.html</loc><changefreq>weekly</changefreq></url>
 
+  <url><loc>https://uk-housing.dataindp.com/blog/</loc><changefreq>weekly</changefreq></url>
+
+  <url><loc>https://uk-housing.dataindp.com/blog/why-we-built-this-site.html</loc><changefreq>weekly</changefreq></url>
+
   <url><loc>https://uk-housing.dataindp.com/areas/aberdeenshire.html</loc><changefreq>weekly</changefreq></url>
 
   <url><loc>https://uk-housing.dataindp.com/areas/adur.html</loc><changefreq>weekly</changefreq></url>

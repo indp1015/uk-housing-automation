@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title> — Blog</title>
+<link>https://uk-housing.dataindp.com/blog/</link>
+<description>How the site works and what official UK housing data says: fair value, Market Score, UK House Price Index and ONS statistics notes.</description>
+<language>en</language>
+
+<item>
+<title>Why we built this site</title>
+<link>https://uk-housing.dataindp.com/blog/why-we-built-this-site.html</link>
+<guid>https://uk-housing.dataindp.com/blog/why-we-built-this-site.html</guid>
+<pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+<description>What UK Housing Data is, where the numbers come from, and what we add on top of the official UK House Price Index.</description>
+</item>
+
+</channel>
+</rss>
