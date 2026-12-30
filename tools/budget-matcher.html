@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Housing budget matcher — which areas fit your income and deposit? | UK Housing Data</title>
+  <meta name="description" content="Enter your income and deposit to see which of 360 local authority areas fit your budget — average prices, Market Score, fair-value verdict, gross yield and flood risk, from official UK HPI data (October 2026).">
+  
+  <link rel="alternate" type="application/rss+xml" title="UK Housing Data — Blog" href="https://uk-housing.dataindp.com/feed.xml">
+  <link rel="canonical" href="https://uk-housing.dataindp.com/tools/budget-matcher.html">
+  
+  <meta property="og:title" content="Housing budget matcher — which areas fit your income and deposit? | UK Housing Data">
+  <meta property="og:description" content="Enter your income and deposit to see which of 360 local authority areas fit your budget — average prices, Market Score, fair-value verdict, gross yield and flood risk, from official UK HPI data (October 2026).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uk-housing.dataindp.com/tools/budget-matcher.html">
+  <meta property="og:site_name" content="UK Housing Data">
+  <meta property="og:image" content="https://uk-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "UK Housing Data",
+  "url": "https://uk-housing.dataindp.com",
+  "description": "UK house prices by local authority area: average prices, annual change, five-year trends and sales volumes from the UK House Price Index.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "UK Housing Data",
+    "url": "https://uk-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="../static/style.css?v=20261224a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="../" class="logo">UK Housing Data</a>
+    </div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Areas</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/best-market-score.html">Market Score</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../tools/budget-matcher.html">Tools</a>
+      <a href="../blog/">Blog</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<nav class="breadcrumb"><a href="../">Home</a> › <span>Budget matcher</span></nav>
+<h1>Housing budget matcher</h1>
+<p class="page-meta">UK House Price Index · October 2026</p>
+<p>Enter your gross annual income and the deposit you have saved. Each of the
+  360 local authority areas is checked against its real average sold
+  price (UK House Price Index, October 2026) — no estimates. Results are
+  computed in your browser and the URL updates, so your shortlist is shareable.</p>
+
+<form id="budget-form" class="tool-form" autocomplete="off"
+      data-asset-url="../data/matcher_areas.json">
+  <label for="income">Gross annual income (£)</label>
+  <input id="income" name="income" type="number" min="0" step="500" inputmode="numeric" required>
+  <label for="deposit">Deposit saved (£)</label>
+  <input id="deposit" name="deposit" type="number" min="0" step="500" inputmode="numeric" required>
+  <button type="submit" class="btn">Show matching areas</button>
+</form>
+
+<div id="budget-summary" class="tool-summary" hidden></div>
+<div id="budget-error" class="tool-error" hidden></div>
+<table class="data-table" id="budget-results" hidden>
+  <thead><tr><th>Area</th><th>Average price</th><th>Headroom</th><th>Market Score</th><th>Verdict</th><th>Gross yield</th><th>Flood risk</th></tr></thead>
+  <tbody></tbody>
+</table>
+<p id="budget-empty" class="chart-note" hidden>No areas fit that budget yet — try a larger
+  deposit or income. Every average price here comes straight from the UK HPI; nothing is
+  stretched to fill the table.</p>
+
+<section class="faq">
+  <h2>How the budget is calculated</h2>
+  <p>The matcher applies three caps and takes the lowest:</p>
+  <ul>
+    <li><strong>Income cap</strong> — 4.5× your gross annual
+      income plus your deposit (the standard UK lending multiple).</li>
+    <li><strong>Deposit cap</strong> — your deposit ÷ 10%,
+      the minimum deposit share most lenders require.</li>
+    <li><strong>Stress-test cap</strong> — the largest loan whose monthly payment at a
+      8% stress rate over a
+      25-year term stays under
+      40% of your gross monthly income.</li>
+  </ul>
+  <p>These are stated, fixed parameters — a screening model, not lending advice. Lenders
+    apply their own criteria and will look at your outgoings too. Data sources are listed
+    in the <a href="../methodology.html">methodology</a>.</p>
+</section>
+
+<section class="faq">
+  <h2>What the columns mean</h2>
+  <p><strong>Market Score</strong> ranks each area 0–100 on yields, affordability, price
+    momentum and employment. <strong>Verdict</strong> comes from the site's fair-value
+    model (England &amp; Wales). <strong>Gross yield</strong> uses ONS private rental
+    statistics. <strong>Flood risk</strong> is the Environment Agency's share of properties
+    in flood-risk zones (England). A dash means the figure is not published for that area —
+    gaps are never filled in.</p>
+</section>
+
+<script src="../static/matcher.js"></script>
+<script src="../static/tools-budget.js"></script>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 UK Housing Data. UK House Price Index data (October 2026), published under the Open Government Licence v3.0.
+      <span class="data-as-of">Data as of 2026-12-30</span></p>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Areas</a>
+      <a href="../compare/index.html">Compare</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/best-market-score.html">Market Score</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../tools/budget-matcher.html">Tools</a>
+      <a href="../blog/">Blog</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>HM Land Registry / ONS UK House Price Index</strong>. Contains HM Land Registry and
+      ONS data &copy; Crown copyright and database rights, used under the
+      <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.
+      The UK HPI is published monthly by HM Land Registry in partnership with ONS.
+      This site is independent and not endorsed by HM Land Registry or ONS.<br>
+      Average prices are cash (non-seasonally adjusted) prices for residential properties sold each month.
+    </p>
+
+    <p class="footer-attribution">
+      UK HPI — <a href="https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads" target="_blank" rel="noopener">gov.uk/uk-house-price-index</a>
+      · Licence — <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">OGL v3.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

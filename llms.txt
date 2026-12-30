@@ -1,0 +1,391 @@
+# UK Housing Data
+
+Independent UK house price statistics for 360 local authority areas, generated directly from the official UK House Price Index (October 2026). No estimates or forecasts are added on top of the source data.
+
+## Area pages
+
+- https://uk-housing.dataindp.com/areas/aberdeenshire.html: Aberdeenshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/adur.html: Adur house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/amber-valley.html: Amber Valley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/angus.html: Angus house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/antrim-and-newtownabbey.html: Antrim and Newtownabbey house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/ards-and-north-down.html: Ards and North Down house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/argyll-and-bute.html: Argyll and Bute house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/armagh-city-banbridge-and-craigavon.html: Armagh City Banbridge and Craigavon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/arun.html: Arun house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/ashfield.html: Ashfield house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/ashford.html: Ashford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/babergh.html: Babergh house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/barking-and-dagenham.html: Barking and Dagenham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/barnet.html: Barnet house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/barnsley.html: Barnsley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/basildon.html: Basildon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/basingstoke-and-deane.html: Basingstoke and Deane house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bassetlaw.html: Bassetlaw house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bath-and-north-east-somerset.html: Bath and North East Somerset house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bedford.html: Bedford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/belfast.html: Belfast house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bexley.html: Bexley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/birmingham.html: Birmingham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/blaby.html: Blaby house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/blackburn-with-darwen.html: Blackburn with Darwen house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/blackpool.html: Blackpool house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/blaenau-gwent.html: Blaenau Gwent house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bolsover.html: Bolsover house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bolton.html: Bolton house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/boston.html: Boston house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bournemouth-christchurch-and-poole.html: Bournemouth Christchurch and Poole house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bracknell-forest.html: Bracknell Forest house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bradford.html: Bradford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/braintree.html: Braintree house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/breckland.html: Breckland house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/brent.html: Brent house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/brentwood.html: Brentwood house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bridgend.html: Bridgend house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/brighton-and-hove.html: Brighton and Hove house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/broadland.html: Broadland house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bromley.html: Bromley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bromsgrove.html: Bromsgrove house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/broxbourne.html: Broxbourne house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/broxtowe.html: Broxtowe house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/buckinghamshire.html: Buckinghamshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/burnley.html: Burnley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/bury.html: Bury house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/caerphilly.html: Caerphilly house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/calderdale.html: Calderdale house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/cambridge.html: Cambridge house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/camden.html: Camden house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/cannock-chase.html: Cannock Chase house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/canterbury.html: Canterbury house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/cardiff.html: Cardiff house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/carmarthenshire.html: Carmarthenshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/castle-point.html: Castle Point house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/causeway-coast-and-glens.html: Causeway Coast and Glens house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/central-bedfordshire.html: Central Bedfordshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/ceredigion.html: Ceredigion house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/charnwood.html: Charnwood house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/chelmsford.html: Chelmsford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/cheltenham.html: Cheltenham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/cherwell.html: Cherwell house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/cheshire-east.html: Cheshire East house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/cheshire-west-and-chester.html: Cheshire West and Chester house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/chesterfield.html: Chesterfield house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/chichester.html: Chichester house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/chorley.html: Chorley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-aberdeen.html: City of Aberdeen house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-bristol.html: City of Bristol house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-derby.html: City of Derby house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-dundee.html: City of Dundee house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-edinburgh.html: City of Edinburgh house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-glasgow.html: City of Glasgow house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-kingston-upon-hull.html: City of Kingston upon Hull house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-london.html: City of London house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-nottingham.html: City of Nottingham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-peterborough.html: City of Peterborough house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-plymouth.html: City of Plymouth house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/city-of-westminster.html: City of Westminster house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/clackmannanshire.html: Clackmannanshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/colchester.html: Colchester house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/conwy.html: Conwy house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/cornwall.html: Cornwall house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/cotswold.html: Cotswold house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/county-durham.html: County Durham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/coventry.html: Coventry house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/crawley.html: Crawley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/croydon.html: Croydon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/cumberland.html: Cumberland house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/dacorum.html: Dacorum house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/darlington.html: Darlington house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/dartford.html: Dartford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/denbighshire.html: Denbighshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/derbyshire-dales.html: Derbyshire Dales house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/derry-city-and-strabane.html: Derry City and Strabane house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/doncaster.html: Doncaster house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/dorset.html: Dorset house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/dover.html: Dover house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/dudley.html: Dudley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/dumfries-and-galloway.html: Dumfries and Galloway house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/ealing.html: Ealing house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-ayrshire.html: East Ayrshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-cambridgeshire.html: East Cambridgeshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-devon.html: East Devon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-dunbartonshire.html: East Dunbartonshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-hampshire.html: East Hampshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-hertfordshire.html: East Hertfordshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-lindsey.html: East Lindsey house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-lothian.html: East Lothian house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-renfrewshire.html: East Renfrewshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-riding-of-yorkshire.html: East Riding of Yorkshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-staffordshire.html: East Staffordshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/east-suffolk.html: East Suffolk house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/eastbourne.html: Eastbourne house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/eastleigh.html: Eastleigh house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/elmbridge.html: Elmbridge house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/enfield.html: Enfield house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/epping-forest.html: Epping Forest house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/epsom-and-ewell.html: Epsom and Ewell house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/erewash.html: Erewash house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/exeter.html: Exeter house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/falkirk.html: Falkirk house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/fareham.html: Fareham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/fenland.html: Fenland house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/fermanagh-and-omagh.html: Fermanagh and Omagh house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/fife.html: Fife house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/flintshire.html: Flintshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/folkestone-and-hythe.html: Folkestone and Hythe house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/forest-of-dean.html: Forest of Dean house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/fylde.html: Fylde house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/gateshead.html: Gateshead house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/gedling.html: Gedling house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/gloucester.html: Gloucester house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/gosport.html: Gosport house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/gravesham.html: Gravesham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/great-yarmouth.html: Great Yarmouth house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/greenwich.html: Greenwich house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/guildford.html: Guildford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/gwynedd.html: Gwynedd house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/hackney.html: Hackney house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/halton.html: Halton house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/hammersmith-and-fulham.html: Hammersmith and Fulham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/harborough.html: Harborough house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/haringey.html: Haringey house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/harlow.html: Harlow house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/harrow.html: Harrow house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/hart.html: Hart house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/hartlepool.html: Hartlepool house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/hastings.html: Hastings house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/havant.html: Havant house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/havering.html: Havering house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/herefordshire.html: Herefordshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/hertsmere.html: Hertsmere house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/high-peak.html: High Peak house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/highland.html: Highland house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/hillingdon.html: Hillingdon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/hinckley-and-bosworth.html: Hinckley and Bosworth house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/horsham.html: Horsham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/hounslow.html: Hounslow house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/huntingdonshire.html: Huntingdonshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/hyndburn.html: Hyndburn house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/inverclyde.html: Inverclyde house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/ipswich.html: Ipswich house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/isle-of-anglesey.html: Isle of Anglesey house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/isle-of-wight.html: Isle of Wight house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/islington.html: Islington house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/kensington-and-chelsea.html: Kensington and Chelsea house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/kings-lynn-and-west-norfolk.html: King's Lynn and West Norfolk house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/kingston-upon-thames.html: Kingston upon Thames house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/kirklees.html: Kirklees house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/knowsley.html: Knowsley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/lambeth.html: Lambeth house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/lancaster.html: Lancaster house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/leeds.html: Leeds house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/leicester.html: Leicester house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/lewes.html: Lewes house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/lewisham.html: Lewisham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/lichfield.html: Lichfield house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/lincoln.html: Lincoln house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/lisburn-and-castlereagh.html: Lisburn and Castlereagh house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/liverpool.html: Liverpool house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/luton.html: Luton house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/maidstone.html: Maidstone house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/maldon.html: Maldon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/malvern-hills.html: Malvern Hills house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/manchester.html: Manchester house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/mansfield.html: Mansfield house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/medway.html: Medway house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/melton.html: Melton house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/merthyr-tydfil.html: Merthyr Tydfil house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/merton.html: Merton house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/mid-devon.html: Mid Devon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/mid-suffolk.html: Mid Suffolk house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/mid-sussex.html: Mid Sussex house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/mid-ulster.html: Mid Ulster house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/mid-and-east-antrim.html: Mid and East Antrim house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/middlesbrough.html: Middlesbrough house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/midlothian.html: Midlothian house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/milton-keynes.html: Milton Keynes house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/mole-valley.html: Mole Valley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/monmouthshire.html: Monmouthshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/moray.html: Moray house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/na-h-eileanan-siar.html: Na h-Eileanan Siar house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/neath-port-talbot.html: Neath Port Talbot house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/new-forest.html: New Forest house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/newark-and-sherwood.html: Newark and Sherwood house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/newcastle-upon-tyne.html: Newcastle upon Tyne house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/newcastle-under-lyme.html: Newcastle-under-Lyme house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/newham.html: Newham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/newport.html: Newport house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/newry-mourne-and-down.html: Newry Mourne and Down house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-ayrshire.html: North Ayrshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-devon.html: North Devon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-east-derbyshire.html: North East Derbyshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-east-lincolnshire.html: North East Lincolnshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-hertfordshire.html: North Hertfordshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-kesteven.html: North Kesteven house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-lanarkshire.html: North Lanarkshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-lincolnshire.html: North Lincolnshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-norfolk.html: North Norfolk house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-northamptonshire.html: North Northamptonshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-somerset.html: North Somerset house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-tyneside.html: North Tyneside house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-warwickshire.html: North Warwickshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-west-leicestershire.html: North West Leicestershire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/north-yorkshire.html: North Yorkshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/northumberland.html: Northumberland house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/norwich.html: Norwich house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/nuneaton-and-bedworth.html: Nuneaton and Bedworth house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/oadby-and-wigston.html: Oadby and Wigston house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/oldham.html: Oldham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/orkney-islands.html: Orkney Islands house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/oxford.html: Oxford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/pembrokeshire.html: Pembrokeshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/pendle.html: Pendle house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/perth-and-kinross.html: Perth and Kinross house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/portsmouth.html: Portsmouth house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/powys.html: Powys house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/preston.html: Preston house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/reading.html: Reading house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/redbridge.html: Redbridge house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/redcar-and-cleveland.html: Redcar and Cleveland house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/redditch.html: Redditch house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/reigate-and-banstead.html: Reigate and Banstead house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/renfrewshire.html: Renfrewshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/rhondda-cynon-taf.html: Rhondda Cynon Taf house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/ribble-valley.html: Ribble Valley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/richmond-upon-thames.html: Richmond upon Thames house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/rochdale.html: Rochdale house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/rochford.html: Rochford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/rossendale.html: Rossendale house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/rother.html: Rother house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/rotherham.html: Rotherham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/rugby.html: Rugby house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/runnymede.html: Runnymede house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/rushcliffe.html: Rushcliffe house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/rushmoor.html: Rushmoor house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/rutland.html: Rutland house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/salford.html: Salford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/sandwell.html: Sandwell house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/scottish-borders.html: Scottish Borders house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/sefton.html: Sefton house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/sevenoaks.html: Sevenoaks house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/sheffield.html: Sheffield house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/shetland-islands.html: Shetland Islands house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/shropshire.html: Shropshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/slough.html: Slough house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/solihull.html: Solihull house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/somerset.html: Somerset house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-ayrshire.html: South Ayrshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-cambridgeshire.html: South Cambridgeshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-derbyshire.html: South Derbyshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-gloucestershire.html: South Gloucestershire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-hams.html: South Hams house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-holland.html: South Holland house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-kesteven.html: South Kesteven house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-lanarkshire.html: South Lanarkshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-norfolk.html: South Norfolk house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-oxfordshire.html: South Oxfordshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-ribble.html: South Ribble house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-staffordshire.html: South Staffordshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/south-tyneside.html: South Tyneside house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/southampton.html: Southampton house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/southend-on-sea.html: Southend-on-Sea house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/southwark.html: Southwark house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/spelthorne.html: Spelthorne house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/st-albans.html: St Albans house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/st-helens.html: St Helens house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/stafford.html: Stafford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/staffordshire-moorlands.html: Staffordshire Moorlands house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/stevenage.html: Stevenage house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/stirling.html: Stirling house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/stockport.html: Stockport house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/stockton-on-tees.html: Stockton-on-Tees house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/stoke-on-trent.html: Stoke-on-Trent house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/stratford-on-avon.html: Stratford-on-Avon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/stroud.html: Stroud house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/sunderland.html: Sunderland house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/surrey-heath.html: Surrey Heath house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/sutton.html: Sutton house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/swale.html: Swale house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/swansea.html: Swansea house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/swindon.html: Swindon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/tameside.html: Tameside house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/tamworth.html: Tamworth house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/tandridge.html: Tandridge house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/teignbridge.html: Teignbridge house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/telford-and-wrekin.html: Telford and Wrekin house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/tendring.html: Tendring house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/test-valley.html: Test Valley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/tewkesbury.html: Tewkesbury house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/thanet.html: Thanet house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/three-rivers.html: Three Rivers house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/thurrock.html: Thurrock house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/tonbridge-and-malling.html: Tonbridge and Malling house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/torbay.html: Torbay house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/torfaen.html: Torfaen house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/torridge.html: Torridge house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/tower-hamlets.html: Tower Hamlets house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/trafford.html: Trafford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/tunbridge-wells.html: Tunbridge Wells house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/uttlesford.html: Uttlesford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/vale-of-glamorgan.html: Vale of Glamorgan house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/vale-of-white-horse.html: Vale of White Horse house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wakefield.html: Wakefield house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/walsall.html: Walsall house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/waltham-forest.html: Waltham Forest house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wandsworth.html: Wandsworth house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/warrington.html: Warrington house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/warwick.html: Warwick house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/watford.html: Watford house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/waverley.html: Waverley house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wealden.html: Wealden house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/welwyn-hatfield.html: Welwyn Hatfield house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/west-berkshire.html: West Berkshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/west-devon.html: West Devon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/west-dunbartonshire.html: West Dunbartonshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/west-lancashire.html: West Lancashire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/west-lindsey.html: West Lindsey house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/west-lothian.html: West Lothian house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/west-northamptonshire.html: West Northamptonshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/west-oxfordshire.html: West Oxfordshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/west-suffolk.html: West Suffolk house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/westmorland-and-furness.html: Westmorland and Furness house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wigan.html: Wigan house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wiltshire.html: Wiltshire house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/winchester.html: Winchester house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/windsor-and-maidenhead.html: Windsor and Maidenhead house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wirral.html: Wirral house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/woking.html: Woking house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wokingham.html: Wokingham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wolverhampton.html: Wolverhampton house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/worcester.html: Worcester house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/worthing.html: Worthing house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wrexham.html: Wrexham house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wychavon.html: Wychavon house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wyre.html: Wyre house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/wyre-forest.html: Wyre Forest house prices, trends and fair-value verdict
+- https://uk-housing.dataindp.com/areas/york.html: York house prices, trends and fair-value verdict
+
+## Rankings
+
+- https://uk-housing.dataindp.com/rankings/most-expensive.html: the 20 most expensive areas
+- https://uk-housing.dataindp.com/rankings/most-affordable.html: the 20 most affordable areas
+- https://uk-housing.dataindp.com/rankings/fastest-rising.html: the 20 fastest-rising markets
+- https://uk-housing.dataindp.com/rankings/most-undervalued.html: the 20 most undervalued areas (fair-value model)
+- https://uk-housing.dataindp.com/rankings/most-overvalued.html: the 20 most overvalued areas (fair-value model)
+- https://uk-housing.dataindp.com/rankings/highest-yields.html: the 20 highest gross rental yields
+- https://uk-housing.dataindp.com/rankings/best-market-score.html: the 20 best markets by Market Score
+- https://uk-housing.dataindp.com/rankings/upgrade-opportunity.html: the biggest EPC upgrade opportunities
+- https://uk-housing.dataindp.com/rankings/green-belt.html: Green Belt supply constraints
+- https://uk-housing.dataindp.com/rankings/flood-risk.html: properties at risk of flooding
+
+## Tools
+
+- https://uk-housing.dataindp.com/tools/budget-matcher.html: enter your income and deposit to see which areas fit your budget — an affordability model with stated parameters (4.5x income multiple, 10% minimum deposit, 8% stress test over a 25-year term), not lending advice
+- https://uk-housing.dataindp.com/tools/find-my-area.html: filter all 360 areas by price band, gross yield, Market Score and flood risk
+- https://uk-housing.dataindp.com/data/matcher_areas.json: the machine-readable per-area facts behind both tools
+
+## Data & feed
+
+- https://uk-housing.dataindp.com/data/uk_hpi_data.csv: the full local-authority-level dataset behind every page on this site, as CSV
+- https://uk-housing.dataindp.com/compare/index.html: head-to-head area comparisons
+- https://uk-housing.dataindp.com/sitemap.xml: every page on the site
