@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How the fair value map is built | UK Housing Data</title>
+  <meta name="description" content="The regression behind the fair value verdict: what goes in, how strong it is, and what the most over- and undervalued areas look like.">
+  
+  <link rel="alternate" type="application/rss+xml" title="UK Housing Data — Blog" href="https://uk-housing.dataindp.com/feed.xml">
+  <link rel="canonical" href="https://uk-housing.dataindp.com/blog/fair-value-map-explained.html">
+  <meta property="og:title" content="How the fair value map is built | UK Housing Data">
+  <meta property="og:description" content="The regression behind the fair value verdict: what goes in, how strong it is, and what the most over- and undervalued areas look like.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uk-housing.dataindp.com/blog/fair-value-map-explained.html">
+  <meta property="og:site_name" content="UK Housing Data">
+  <meta property="og:image" content="https://uk-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "UK Housing Data",
+  "url": "https://uk-housing.dataindp.com",
+  "description": "UK house prices by local authority area: average prices, annual change, five-year trends and sales volumes from the UK House Price Index.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "UK Housing Data",
+    "url": "https://uk-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="../static/style.css?v=20261224a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="../" class="logo">UK Housing Data</a>
+    </div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Areas</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/best-market-score.html">Market Score</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../blog/">Blog</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How the fair value map is built",
+  "description": "The regression behind the fair value verdict: what goes in, how strong it is, and what the most over- and undervalued areas look like.",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "inLanguage": "en",
+  "author": {"@type": "Organization", "name": "UK Housing Data", "url": "https://uk-housing.dataindp.com"},
+  "publisher": {"@type": "Organization", "name": "UK Housing Data", "url": "https://uk-housing.dataindp.com"},
+  "mainEntityOfPage": "https://uk-housing.dataindp.com/blog/fair-value-map-explained.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://uk-housing.dataindp.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://uk-housing.dataindp.com/blog/"},
+    {"@type": "ListItem", "position": 3, "name": "How the fair value map is built", "item": "https://uk-housing.dataindp.com/blog/fair-value-map-explained.html"}
+  ]
+}
+</script>
+
+<article class="blog-post">
+<p class="breadcrumb">
+  <a href="../">Home</a> ›
+  <a href="../blog/">Blog</a> ›
+  How the fair value map is built
+</p>
+
+<h1>How the fair value map is built</h1>
+<p class="post-meta-header">
+  <span class="post-category">Methodology</span>
+  · Published 2026-12-30
+  
+  · 7 min read
+</p>
+
+<div class="post-content">
+  <p>The fair value map answers one question: <em>is this area’s average price high or low, given what people earn and what rents are paid there?</em> It is a cross-sectional regression run across the local authority areas, regressing the average price on three inputs.</p><h3>The model</h3><p>We regress the log of average price on the log of median full-time pay, the log of average monthly rent, and the claimant rate:</p><ul><li><strong>Median pay elasticity ≈ 0.57</strong> — a 10% rise in local pay is associated with a roughly 5.7% rise in average price, all else equal.</li><li><strong>Rent elasticity ≈ 0.93</strong> — rents are the dominant driver; price tracks what the rental market pays.</li><li><strong>Claimant rate</strong> — a small negative effect: higher unemployment is associated with slightly lower prices.</li></ul><p>The model explains <strong>92.6%</strong> of the variation in prices across areas (R² = 0.926). The inputs come from official ONS sources — full-time pay from the ASHE survey via Nomis, private rents from the ONS, and the claimant rate. The regression uses <strong>315 of the 360 areas</strong> where all inputs are present.</p><h3>What it produces</h3><p>For each area the model gives an expected price; the gap between the actual and expected price is the <strong>fair value percentage</strong>. Areas above +15% are <strong>overvalued</strong>, below −15% are <strong>undervalued</strong>, and the rest are <strong>fairly priced</strong>. Right now the split is 260 fair, 31 overvalued and 24 undervalued.</p><p>The most overvalued areas tend to be commuter belts and rural lifestyle markets: <strong>Elmbridge +28.1%</strong>, Powys +27.4%, Ceredigion +26.1%, and Derbyshire Dales and North Devon both at +23.2%.</p><p>The most undervalued areas are concentrated in the North East, South Coast cities and a few London boroughs: <strong>Tower Hamlets −24.0%</strong>, Newcastle upon Tyne −23.8%, Dartford −23.3% and Southampton −22.1%.</p><h3>Caveats</h3><p>This is a cross-sectional snapshot. A negative fair value means the price is low relative to what local incomes and rents would support; a positive one means the opposite. Small local samples and lagging official data add noise. Read it alongside the <a href="https://uk-housing.dataindp.com/methodology.html">full methodology</a> and the <a href="https://uk-housing.dataindp.com/rankings/most-overvalued.html">overvalued rankings</a>.</p>
+</div>
+
+<hr>
+
+<div class="related-links">
+  <h3>Explore the data</h3>
+  <ul>
+    <li><a href="../">UK Housing Market Overview</a></li>
+    <li><a href="../areas.html">All Areas</a></li>
+    <li><a href="../rankings/most-undervalued.html">Fair Value Rankings</a></li>
+    <li><a href="../rankings/best-market-score.html">Market Score Rankings</a></li>
+    <li><a href="../methodology.html">Methodology</a></li>
+  </ul>
+</div>
+
+<p class="methodology">
+  <strong>About this article:</strong> part of the UK Housing Data blog, written from
+  official UK sources — the UK House Price Index (HM Land Registry / ONS) and ONS
+  statistics. It explains how the site works and how to read the data; it is not
+  investment advice. Figures are fixed as of the publication date shown above.
+</p>
+
+</article>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 UK Housing Data. UK House Price Index data (October 2026), published under the Open Government Licence v3.0.
+      <span class="data-as-of">Data as of 2026-12-30</span></p>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Areas</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/best-market-score.html">Market Score</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../blog/">Blog</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>HM Land Registry / ONS UK House Price Index</strong>. Contains HM Land Registry and
+      ONS data &copy; Crown copyright and database rights, used under the
+      <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.
+      The UK HPI is published monthly by HM Land Registry in partnership with ONS.
+      This site is independent and not endorsed by HM Land Registry or ONS.<br>
+      Average prices are cash (non-seasonally adjusted) prices for residential properties sold each month.
+    </p>
+
+    <p class="footer-attribution">
+      UK HPI — <a href="https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads" target="_blank" rel="noopener">gov.uk/uk-house-price-index</a>
+      · Licence — <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">OGL v3.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
