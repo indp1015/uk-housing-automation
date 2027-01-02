@@ -73,7 +73,7 @@
 
 <nav class="breadcrumb"><a href="./">Home</a> › <span>Methodology</span></nav>
 <h1>Methodology</h1>
-<p class="page-meta">Last updated 2026-12-30</p>
+<p class="page-meta">Last updated 2027-01-02</p>
 
 <h2>Data source</h2>
 <p>All price and sales data on this site comes from a single source: the <strong>UK House Price Index (UK HPI)</strong>, published monthly by <strong>HM Land Registry in partnership with the Office for National Statistics (ONS)</strong>. We download the official UK HPI full file and process it locally.</p>
@@ -89,6 +89,33 @@
   <li><strong>Sales volumes</strong> — published counts of registered completions per month.</li>
   <li><strong>Rankings</strong> — areas ranked by their latest average price across all 360 local authority areas in the UK HPI.</li>
 </ul>
+
+<h2>Claims and formulas</h2>
+<p>Every derived number on this site comes from one of the claim families below,
+each stated with the formula the code actually runs. When an input is missing the
+claim is dropped — no N/A placeholders, no estimates standing in.</p>
+<table class="data-table">
+  <thead><tr><th>Claim</th><th>Formula</th><th>Where it appears</th></tr></thead>
+  <tbody>
+  <tr><td>Annual change</td><td>Published by the UK HPI (12-month % change, as released)</td><td>Area pages, rankings</td></tr>
+  <tr><td>Monthly change</td><td>100 × (P<sub>t</sub> ÷ P<sub>t−1</sub> − 1)</td><td>Area pages, market briefing</td></tr>
+  <tr><td>5-year change</td><td>100 × (P<sub>latest</sub> ÷ P<sub>5 years earlier</sub> − 1)</td><td>Area pages</td></tr>
+  <tr><td>Gross rental yield</td><td>rent × 12 ÷ price × 100</td><td>Area pages, rankings, market briefing</td></tr>
+  <tr><td>Income-to-price</td><td>income × 12 ÷ price × 100</td><td>Market Score axis</td></tr>
+  <tr><td>Rent burden</td><td>rent × 12 ÷ income × 100</td><td>Area pages (display only)</td></tr>
+  <tr><td>Price-to-rent</td><td>price ÷ (rent × 12) — years of annual rents</td><td>Area insight text</td></tr>
+  <tr><td>Market Score</td><td>Σ (weight<sub>axis</sub> × percentile<sub>axis</sub>) ÷ Σ weights, over the seven axes above (missing axes re-normalized)</td><td>Rankings, tools, area pages</td></tr>
+  <tr><td>Fair value gap</td><td>100 × (price ÷ model value − 1), model below</td><td>Area pages, rankings, <a href="./fair-value-index.html">Fair Value Index</a></td></tr>
+  <tr><td>Affordable budget</td><td>min(4.5 × income + deposit, deposit-capped price, stressed-payment cap: 40% of income at 8% over 25 years), deposit ≥ 10% of price</td><td><a href="./tools/budget-matcher.html">Budget matcher</a></td></tr>
+  <tr><td>Compare deltas</td><td>B − A per metric; percentage gap 100 × (B ÷ A − 1)</td><td><a href="./compare/index.html">Compare pages</a></td></tr>
+  <tr><td>Longest runs</td><td>longest run of consecutive months with rising (or falling) monthly change, ending at the latest month</td><td>Market briefing</td></tr>
+  <tr><td>Ranking movers</td><td>current YoY rank minus year-earlier rank, over the areas priced in both months</td><td>Market briefing</td></tr>
+  <tr><td>Record highs</td><td>latest price is the highest price in its full monthly series (needs at least two prior points)</td><td>Area pages, market briefing</td></tr>
+  <tr><td>Below peak</td><td>100 × (P<sub>latest</sub> ÷ P<sub>peak</sub> − 1), negative = below peak</td><td>Area pages, market briefing</td></tr>
+  <tr><td>Quintile entries</td><td>areas entering the top or bottom 20% of annual change versus the same month a year earlier</td><td>Market briefing</td></tr>
+  <tr><td>Verdict flips</td><td>fair-value band changed versus the previous model run</td><td>Market briefing</td></tr>
+  </tbody>
+</table>
 
 <h2>The Market Score (v2)</h2>
 <p>Price tells you what an area costs; the <strong>Market Score</strong> rates how attractive its housing market looks overall. Each area's metrics are converted to percentiles across all 360 areas, then combined into one 0–100 score using these seven axes:</p>
@@ -155,7 +182,7 @@
 <h2>The fair-value model</h2>
 <p>A price alone tells you what a home costs, not whether it is worth it. So alongside the official index we estimate what each area <em>should</em> cost given its fundamentals, and report the gap. The model is one cross-sectional regression across 315 England &amp; Wales local authority areas (Scotland and Northern Ireland lack matching rent and unemployment coverage and are shown as N/A):</p>
 <p><code>log(price) = b0 + b1·log(median full-time pay) + b2·log(median monthly rent) + b3·claimant rate</code></p>
-<p>Fitted coefficients (2026-12-23):</p>
+<p>Fitted coefficients (2026-12-31):</p>
 <ul>
   <li><strong>b0 (intercept)</strong> = 0.31</li>
   <li><strong>b1 (pay elasticity)</strong> = 0.570 — a 10% rise in local full-time median pay maps to roughly a 5.7% rise in prices</li>
@@ -188,8 +215,8 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p>&copy; 2026 UK Housing Data. UK House Price Index data (October 2026), published under the Open Government Licence v3.0.
-      <span class="data-as-of">Data as of 2026-12-30</span></p>
+    <p>&copy; 2027 UK Housing Data. UK House Price Index data (October 2026), published under the Open Government Licence v3.0.
+      <span class="data-as-of">Data as of 2027-01-02</span></p>
     <nav>
       <a href="./">Home</a>
       <a href="./areas.html">All Areas</a>

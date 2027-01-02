@@ -1,0 +1,316 @@
+gss_code,name,country,latest_price,fair_value_pct,verdict
+E09000030,Tower Hamlets,England,460854,-24.0,Undervalued
+E08000021,Newcastle upon Tyne,England,213968,-23.8,Undervalued
+E07000107,Dartford,England,339311,-23.3,Undervalued
+E07000243,Stevenage,England,303561,-22.6,Undervalued
+E06000045,Southampton,England,232553,-22.1,Undervalued
+E06000044,Portsmouth,England,240746,-22.0,Undervalued
+E06000025,South Gloucestershire,England,334184,-21.8,Undervalued
+W06000024,Merthyr Tydfil,Wales,150437,-21.0,Undervalued
+E07000138,Lincoln,England,184973,-20.4,Undervalued
+E08000037,Gateshead,England,160311,-20.1,Undervalued
+E09000004,Bexley,England,408396,-19.7,Undervalued
+E06000022,Bath and North East Somerset,England,412480,-19.6,Undervalued
+E06000002,Middlesbrough,England,138071,-19.5,Undervalued
+E06000047,County Durham,England,141956,-19.1,Undervalued
+E09000033,City of Westminster,England,820375,-18.9,Undervalued
+E07000041,Exeter,England,283549,-18.8,Undervalued
+E08000006,Salford,England,228684,-18.8,Undervalued
+E06000023,City of Bristol,England,351436,-18.3,Undervalued
+E07000088,Gosport,England,236897,-17.7,Undervalued
+E06000063,Cumberland,England,177868,-17.3,Undervalued
+E07000245,West Suffolk,England,298971,-17.2,Undervalued
+E08000011,Knowsley,England,197619,-16.4,Undervalued
+E07000118,Chorley,England,213591,-16.2,Undervalued
+E07000148,Norwich,England,230073,-16.0,Undervalued
+E07000086,Eastleigh,England,313049,-14.9,Fairly valued
+W06000012,Neath Port Talbot,Wales,162851,-14.8,Fairly valued
+E06000004,Stockton-on-Tees,England,173346,-14.6,Fairly valued
+E07000212,Runnymede,England,471551,-14.5,Fairly valued
+E08000012,Liverpool,England,188655,-14.4,Fairly valued
+E08000013,St Helens,England,184661,-14.4,Fairly valued
+E06000014,York,England,302945,-13.6,Fairly valued
+E08000024,Sunderland,England,148990,-13.5,Fairly valued
+E06000005,Darlington,England,161909,-13.3,Fairly valued
+E07000128,Wyre,England,192401,-13.2,Fairly valued
+W06000016,Rhondda Cynon Taf,Wales,171588,-13.1,Fairly valued
+E06000030,Swindon,England,258043,-12.6,Fairly valued
+W06000019,Blaenau Gwent,Wales,147797,-12.2,Fairly valued
+E07000119,Fylde,England,231076,-12.2,Fairly valued
+E06000009,Blackpool,England,137879,-12.0,Fairly valued
+E08000003,Manchester,England,251900,-11.8,Fairly valued
+E09000022,Lambeth,England,532469,-11.7,Fairly valued
+E09000032,Wandsworth,England,683911,-11.7,Fairly valued
+E07000008,Cambridge,England,474111,-10.9,Fairly valued
+E07000177,Cherwell,England,365409,-10.9,Fairly valued
+E07000081,Gloucester,England,236902,-10.9,Fairly valued
+E09000011,Greenwich,England,466266,-10.8,Fairly valued
+E07000115,Tonbridge and Malling,England,397560,-10.5,Fairly valued
+E07000195,Newcastle-under-Lyme,England,200100,-10.4,Fairly valued
+E07000126,South Ribble,England,214114,-10.4,Fairly valued
+E07000087,Fareham,England,330221,-10.2,Fairly valued
+E07000120,Hyndburn,England,141855,-10.0,Fairly valued
+E06000042,Milton Keynes,England,324372,-9.8,Fairly valued
+E09000025,Newham,England,388785,-9.8,Fairly valued
+E09000028,Southwark,England,564086,-9.6,Fairly valued
+E07000136,Boston,England,179086,-9.4,Fairly valued
+E07000111,Sevenoaks,England,531315,-9.4,Fairly valued
+E06000050,Cheshire West and Chester,England,271340,-9.3,Fairly valued
+E07000226,Crawley,England,334896,-9.3,Fairly valued
+E07000170,Ashfield,England,187150,-9.2,Fairly valued
+E06000010,City of Kingston upon Hull,England,133803,-9.2,Fairly valued
+E07000036,Erewash,England,219941,-9.1,Fairly valued
+E07000178,Oxford,England,482620,-9.1,Fairly valued
+E06000003,Redcar and Cleveland,England,155153,-8.8,Fairly valued
+E08000038,Barnsley,England,176136,-8.7,Fairly valued
+E07000061,Eastbourne,England,250585,-8.6,Fairly valued
+E07000070,Chelmsford,England,378343,-8.5,Fairly valued
+E09000019,Islington,England,663207,-8.5,Fairly valued
+E07000067,Braintree,England,326453,-8.1,Fairly valued
+E06000024,North Somerset,England,313553,-8.1,Fairly valued
+W06000011,Swansea,Wales,209909,-8.1,Fairly valued
+E07000073,Harlow,England,312115,-8.0,Fairly valued
+E07000092,Rushmoor,England,329599,-8.0,Fairly valued
+E06000026,City of Plymouth,England,219614,-7.9,Fairly valued
+E07000220,Rugby,England,282701,-7.9,Fairly valued
+W06000020,Torfaen,Wales,200262,-7.9,Fairly valued
+E07000121,Lancaster,England,205449,-7.7,Fairly valued
+E08000022,North Tyneside,England,201740,-7.5,Fairly valued
+E07000012,South Cambridgeshire,England,438714,-7.3,Fairly valued
+E07000139,North Kesteven,England,246970,-7.2,Fairly valued
+E07000202,Ipswich,England,227663,-6.8,Fairly valued
+W06000005,Flintshire,Wales,220076,-6.7,Fairly valued
+E06000021,Stoke-on-Trent,England,153538,-6.7,Fairly valued
+E07000135,Oadby and Wigston,England,267670,-6.6,Fairly valued
+E07000033,Bolsover,England,184297,-6.2,Fairly valued
+E07000199,Tamworth,England,241049,-6.2,Fairly valued
+E06000034,Thurrock,England,325427,-6.2,Fairly valued
+E07000117,Burnley,England,140212,-6.0,Fairly valued
+E07000242,East Hertfordshire,England,459162,-6.0,Fairly valued
+E07000229,Worthing,England,301539,-5.9,Fairly valued
+E06000036,Bracknell Forest,England,392990,-5.7,Fairly valued
+E07000174,Mansfield,England,190435,-5.7,Fairly valued
+E06000035,Medway,England,298248,-5.7,Fairly valued
+E06000018,City of Nottingham,England,192732,-5.5,Fairly valued
+E07000095,Broxbourne,England,405157,-5.3,Fairly valued
+E07000099,North Hertfordshire,England,427449,-5.3,Fairly valued
+E07000180,Vale of White Horse,England,411751,-5.3,Fairly valued
+E07000071,Colchester,England,294323,-5.1,Fairly valued
+E06000012,North East Lincolnshire,England,153415,-5.1,Fairly valued
+E07000113,Swale,England,293086,-5.1,Fairly valued
+E07000076,Tendring,England,260401,-5.1,Fairly valued
+E07000172,Broxtowe,England,253102,-4.9,Fairly valued
+E08000017,Doncaster,England,174163,-4.6,Fairly valued
+E07000213,Spelthorne,England,436530,-4.6,Fairly valued
+E07000078,Cheltenham,England,329904,-4.5,Fairly valued
+E06000061,North Northamptonshire,England,256739,-4.4,Fairly valued
+E07000109,Gravesham,England,342559,-4.3,Fairly valued
+E06000038,Reading,England,350531,-4.3,Fairly valued
+E08000008,Tameside,England,218016,-4.1,Fairly valued
+E07000069,Castle Point,England,369577,-4.0,Fairly valued
+E07000084,Basingstoke and Deane,England,375624,-3.9,Fairly valued
+E06000064,Westmorland and Furness,England,229894,-3.8,Fairly valued
+E07000103,Watford,England,407372,-3.7,Fairly valued
+E07000011,Huntingdonshire,England,308452,-3.5,Fairly valued
+E07000093,Test Valley,England,369934,-3.5,Fairly valued
+E07000218,North Warwickshire,England,270249,-3.4,Fairly valued
+E08000029,Solihull,England,336440,-3.4,Fairly valued
+W06000015,Cardiff,Wales,281181,-3.2,Fairly valued
+E08000010,Wigan,England,198334,-3.1,Fairly valued
+E06000013,North Lincolnshire,England,181199,-2.9,Fairly valued
+E08000014,Sefton,England,226752,-2.9,Fairly valued
+E08000023,South Tyneside,England,167917,-2.8,Fairly valued
+E07000237,Worcester,England,255156,-2.7,Fairly valued
+W06000010,Carmarthenshire,Wales,198555,-2.6,Fairly valued
+E07000130,Charnwood,England,272166,-2.6,Fairly valued
+E07000131,Harborough,England,339582,-2.6,Fairly valued
+E06000017,Rutland,England,308256,-2.6,Fairly valued
+E07000039,South Derbyshire,England,267607,-2.4,Fairly valued
+W06000013,Bridgend,Wales,213402,-2.3,Fairly valued
+E06000001,Hartlepool,England,140517,-2.3,Fairly valued
+E08000015,Wirral,England,221165,-2.3,Fairly valued
+E08000026,Coventry,England,228072,-2.2,Fairly valued
+E07000108,Dover,England,279194,-2.2,Fairly valued
+E06000058,Bournemouth Christchurch and Poole,England,308534,-2.1,Fairly valued
+E06000027,Torbay,England,218346,-2.1,Fairly valued
+E09000013,Hammersmith and Fulham,England,720266,-2.0,Fairly valued
+E07000132,Hinckley and Bosworth,England,255340,-1.9,Fairly valued
+E07000198,Staffordshire Moorlands,England,222551,-1.9,Fairly valued
+W06000018,Caerphilly,Wales,202541,-1.8,Fairly valued
+E08000039,Sheffield,England,222191,-1.7,Fairly valued
+E07000142,West Lindsey,England,215255,-1.7,Fairly valued
+E06000041,Wokingham,England,495667,-1.5,Fairly valued
+E07000094,Winchester,England,460157,-1.2,Fairly valued
+E07000193,East Staffordshire,England,232016,-1.1,Fairly valued
+E09000006,Bromley,England,526562,-1.0,Fairly valued
+E07000217,Woking,England,431773,-1.0,Fairly valued
+E08000035,Leeds,England,247978,-0.9,Fairly valued
+W06000022,Newport,Wales,227095,-0.9,Fairly valued
+E09000002,Barking and Dagenham,England,356604,-0.8,Fairly valued
+E07000066,Basildon,England,365710,-0.8,Fairly valued
+E09000016,Havering,England,447161,-0.8,Fairly valued
+E07000129,Blaby,England,296428,-0.6,Fairly valued
+E08000036,Wakefield,England,200326,-0.6,Fairly valued
+E06000015,City of Derby,England,213362,-0.4,Fairly valued
+E06000056,Central Bedfordshire,England,358307,-0.3,Fairly valued
+E07000134,North West Leicestershire,England,289002,-0.3,Fairly valued
+E07000197,Stafford,England,257640,-0.2,Fairly valued
+E07000032,Amber Valley,England,235320,-0.1,Fairly valued
+E08000001,Bolton,England,204686,-0.1,Fairly valued
+E07000203,Mid Suffolk,England,324484,-0.1,Fairly valued
+E08000018,Rotherham,England,192318,-0.1,Fairly valued
+E09000008,Croydon,England,391348,-0.0,Fairly valued
+E09000029,Sutton,England,450583,0.0,Fairly valued
+E07000219,Nuneaton and Bedworth,England,223870,0.1,Fairly valued
+E07000083,Tewkesbury,England,327674,0.1,Fairly valued
+E08000002,Bury,England,246266,0.2,Fairly valued
+E06000046,Isle of Wight,England,236143,0.2,Fairly valued
+E07000149,South Norfolk,England,313227,0.2,Fairly valued
+E07000143,Breckland,England,276577,0.3,Fairly valued
+E06000049,Cheshire East,England,308754,0.5,Fairly valued
+E06000031,City of Peterborough,England,235666,0.5,Fairly valued
+E06000066,Somerset,England,279536,0.5,Fairly valued
+E07000192,Cannock Chase,England,238539,0.6,Fairly valued
+E06000007,Warrington,England,256399,0.7,Fairly valued
+E07000227,Horsham,England,451228,0.8,Fairly valued
+E07000209,Guildford,England,536811,1.1,Fairly valued
+E07000090,Havant,England,321495,1.1,Fairly valued
+E07000211,Reigate and Banstead,England,473384,1.1,Fairly valued
+E07000075,Rochford,England,407431,1.1,Fairly valued
+E07000125,Rossendale,England,202401,1.1,Fairly valued
+E07000223,Adur,England,388038,1.2,Fairly valued
+E08000004,Oldham,England,215387,1.2,Fairly valued
+E08000007,Stockport,England,318164,1.2,Fairly valued
+E07000224,Arun,England,323750,1.3,Fairly valued
+E07000010,Fenland,England,224228,1.3,Fairly valued
+E07000123,Preston,England,190419,1.3,Fairly valued
+E09000018,Hounslow,England,503135,1.4,Fairly valued
+E07000228,Mid Sussex,England,437464,1.4,Fairly valued
+E06000006,Halton,England,194037,1.5,Fairly valued
+E06000020,Telford and Wrekin,England,222844,1.5,Fairly valued
+E07000145,Great Yarmouth,England,203752,1.6,Fairly valued
+E07000105,Ashford,England,343407,1.7,Fairly valued
+W06000002,Gwynedd,Wales,198241,1.8,Fairly valued
+E07000194,Lichfield,England,334288,1.8,Fairly valued
+E07000175,Newark and Sherwood,England,239013,1.8,Fairly valued
+E07000181,West Oxfordshire,England,425460,1.8,Fairly valued
+E07000063,Lewes,England,370863,2.0,Fairly valued
+E07000222,Warwick,England,373853,2.1,Fairly valued
+E07000116,Tunbridge Wells,England,452003,2.2,Fairly valued
+E08000009,Trafford,England,395067,2.3,Fairly valued
+E07000112,Folkestone and Hythe,England,310963,2.6,Fairly valued
+E07000236,Redditch,England,244047,2.7,Fairly valued
+E07000068,Brentwood,England,518980,2.9,Fairly valued
+E09000012,Hackney,England,612917,2.9,Fairly valued
+E06000054,Wiltshire,England,328121,2.9,Fairly valued
+E07000034,Chesterfield,England,204855,3.0,Fairly valued
+E07000196,South Staffordshire,England,305724,3.1,Fairly valued
+E06000062,West Northamptonshire,England,292967,3.3,Fairly valued
+E07000234,Bromsgrove,England,336945,3.4,Fairly valued
+E06000037,West Berkshire,England,399002,3.5,Fairly valued
+E07000127,West Lancashire,England,242120,3.5,Fairly valued
+E09000027,Richmond upon Thames,England,800763,3.6,Fairly valued
+E07000009,East Cambridgeshire,England,343968,3.8,Fairly valued
+E07000179,South Oxfordshire,England,477545,4.0,Fairly valued
+E09000015,Harrow,England,522807,4.2,Fairly valued
+E07000241,Welwyn Hatfield,England,450508,4.3,Fairly valued
+W06000006,Wrexham,Wales,210939,4.4,Fairly valued
+E07000096,Dacorum,England,458323,4.5,Fairly valued
+E07000239,Wyre Forest,England,238935,4.6,Fairly valued
+E07000146,King's Lynn and West Norfolk,England,263697,4.7,Fairly valued
+E07000077,Uttlesford,England,477371,4.7,Fairly valued
+E06000008,Blackburn with Darwen,England,166818,4.8,Fairly valued
+E09000007,Camden,England,780415,4.8,Fairly valued
+E07000140,South Holland,England,227703,4.8,Fairly valued
+E07000065,Wealden,England,382955,5.1,Fairly valued
+E06000039,Slough,England,343601,5.4,Fairly valued
+E07000215,Tandridge,England,499358,5.4,Fairly valued
+E06000052,Cornwall,England,273687,5.6,Fairly valued
+E07000114,Thanet,England,259911,5.6,Fairly valued
+E07000072,Epping Forest,England,541181,5.7,Fairly valued
+E07000089,Hart,England,476770,5.8,Fairly valued
+E09000024,Merton,England,612010,5.9,Fairly valued
+E07000106,Canterbury,England,344106,6.0,Fairly valued
+E07000144,Broadland,England,318382,6.1,Fairly valued
+W06000003,Conwy,Wales,215887,6.1,Fairly valued
+E08000031,Wolverhampton,England,217763,6.2,Fairly valued
+E08000033,Calderdale,England,195264,6.3,Fairly valued
+E06000033,Southend-on-Sea,England,327881,6.3,Fairly valued
+E07000173,Gedling,England,249999,6.4,Fairly valued
+E06000011,East Riding of Yorkshire,England,225934,6.6,Fairly valued
+E07000110,Maidstone,England,356130,6.7,Fairly valued
+E07000062,Hastings,England,236649,7.0,Fairly valued
+E07000171,Bassetlaw,England,212037,7.1,Fairly valued
+E07000091,New Forest,England,375609,7.3,Fairly valued
+E09000026,Redbridge,England,488648,7.3,Fairly valued
+E07000208,Epsom and Ewell,England,568786,7.7,Fairly valued
+E07000074,Maldon,England,393556,7.7,Fairly valued
+E07000176,Rushcliffe,England,339155,7.8,Fairly valued
+E07000214,Surrey Heath,England,462421,7.8,Fairly valued
+E06000057,Northumberland,England,214402,8.0,Fairly valued
+E09000021,Kingston upon Thames,England,593031,8.1,Fairly valued
+E07000122,Pendle,England,158444,8.1,Fairly valued
+W06000014,Vale of Glamorgan,Wales,292280,8.3,Fairly valued
+E06000016,Leicester,England,230916,8.6,Fairly valued
+E06000043,Brighton and Hove,England,407452,8.7,Fairly valued
+E07000038,North East Derbyshire,England,256108,8.7,Fairly valued
+E06000055,Bedford,England,333395,9.1,Fairly valued
+E07000085,East Hampshire,England,442434,9.2,Fairly valued
+E08000005,Rochdale,England,212188,9.3,Fairly valued
+E07000037,High Peak,England,261051,9.5,Fairly valued
+E07000221,Stratford-on-Avon,England,396623,9.6,Fairly valued
+E06000040,Windsor and Maidenhead,England,591240,9.9,Fairly valued
+W06000004,Denbighshire,Wales,201002,10.0,Fairly valued
+E07000141,South Kesteven,England,263526,10.0,Fairly valued
+E09000017,Hillingdon,England,473003,10.3,Fairly valued
+E08000030,Walsall,England,220951,10.3,Fairly valued
+E09000010,Enfield,England,469627,10.6,Fairly valued
+E07000046,Torridge,England,260424,10.8,Fairly valued
+E07000047,West Devon,England,291875,11.3,Fairly valued
+E07000240,St Albans,England,667410,11.6,Fairly valued
+E07000079,Cotswold,England,415102,11.9,Fairly valued
+E06000065,North Yorkshire,England,276013,12.1,Fairly valued
+E07000080,Forest of Dean,England,296068,12.2,Fairly valued
+E07000082,Stroud,England,350178,12.4,Fairly valued
+E09000020,Kensington and Chelsea,England,1141355,12.7,Fairly valued
+E07000042,Mid Devon,England,293318,12.8,Fairly valued
+E07000124,Ribble Valley,England,284386,12.8,Fairly valued
+E08000028,Sandwell,England,213766,12.8,Fairly valued
+E06000051,Shropshire,England,284494,13.1,Fairly valued
+E06000060,Buckinghamshire,England,480768,13.3,Fairly valued
+E09000003,Barnet,England,583764,13.8,Fairly valued
+E09000023,Lewisham,England,499050,13.9,Fairly valued
+E07000244,East Suffolk,England,283702,14.4,Fairly valued
+E07000137,East Lindsey,England,215200,14.9,Fairly valued
+E07000098,Hertsmere,England,546866,14.9,Fairly valued
+E08000027,Dudley,England,233937,15.0,Overvalued
+E07000238,Wychavon,England,332613,15.4,Overvalued
+E06000059,Dorset,England,332741,15.5,Overvalued
+E08000034,Kirklees,England,213434,15.8,Overvalued
+E07000210,Mole Valley,England,539127,16.2,Overvalued
+E07000102,Three Rivers,England,591968,16.5,Overvalued
+E07000133,Melton,England,297761,16.9,Overvalued
+E07000045,Teignbridge,England,300551,17.1,Overvalued
+E06000032,Luton,England,286862,17.4,Overvalued
+E07000064,Rother,England,339646,17.8,Overvalued
+E09000005,Brent,England,555516,17.9,Overvalued
+E09000009,Ealing,England,571634,17.9,Overvalued
+E07000147,North Norfolk,England,287054,18.1,Overvalued
+E07000216,Waverley,England,559736,18.2,Overvalued
+E07000200,Babergh,England,336402,18.4,Overvalued
+E07000044,South Hams,England,361712,19.0,Overvalued
+E06000019,Herefordshire,England,291763,19.1,Overvalued
+E07000225,Chichester,England,429914,20.2,Overvalued
+E07000040,East Devon,England,345879,20.4,Overvalued
+W06000009,Pembrokeshire,Wales,225019,21.0,Overvalued
+W06000001,Isle of Anglesey,Wales,234138,21.3,Overvalued
+E07000235,Malvern Hills,England,349601,21.4,Overvalued
+E08000032,Bradford,England,189613,21.7,Overvalued
+E09000014,Haringey,England,608499,22.0,Overvalued
+E08000025,Birmingham,England,234548,22.1,Overvalued
+E09000031,Waltham Forest,England,525701,22.9,Overvalued
+E07000035,Derbyshire Dales,England,337194,23.2,Overvalued
+E07000043,North Devon,England,280584,23.2,Overvalued
+W06000008,Ceredigion,Wales,252076,26.1,Overvalued
+W06000023,Powys,Wales,235791,27.4,Overvalued
+E07000207,Elmbridge,England,737423,28.1,Overvalued

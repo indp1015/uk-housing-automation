@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UK Fair Value Index 2026: 7.6% of modelled areas price below the model&#39;s fair value | UK Housing Data</title>
+  <meta name="description" content="Across 315 local authority areas, 7.6% price below and 9.8% above the fair value their incomes, rents and employment imply.">
+  
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "creator": {"@type": "Organization", "name": "UK Housing Data"}, "description": "Fair-value gaps and verdicts for 315 UK local authority areas: latest average price, the gap to the model\u0027s fair value (percent) and the under/fair/over verdict, derived from the official UK HPI.", "distribution": {"@type": "DataDownload", "contentUrl": "https://uk-housing.dataindp.com/data/fair_value_index.csv", "encodingFormat": "text/csv"}, "license": "https://uk-housing.dataindp.com/terms.html", "name": "UK Fair Value Index by local authority \u2014 UK Housing Data", "url": "https://uk-housing.dataindp.com/fair-value-index.html"}</script>
+
+  <link rel="alternate" type="application/rss+xml" title="UK Housing Data — Blog" href="https://uk-housing.dataindp.com/feed.xml">
+  <link rel="canonical" href="https://uk-housing.dataindp.com/fair-value-">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "about": "315 UK local authority areas", "author": {"@type": "Organization", "name": "UK Housing Data"}, "dateModified": "2027-01-02", "datePublished": "2027-01-02", "description": "Across 315 local authority areas, 7.6% price below and 9.8% above the fair value their incomes, rents and employment imply.", "distribution": {"@type": "DataDownload", "contentUrl": "https://uk-housing.dataindp.com/data/fair_value_index.csv", "encodingFormat": "text/csv"}, "headline": "UK Fair Value Index 2026: 7.6% of modelled areas price below the model\u0027s fair value", "publisher": {"@type": "Organization", "name": "UK Housing Data"}, "url": "https://uk-housing.dataindp.com/fair-value-index.html"}</script>
+  <meta property="og:title" content="UK Fair Value Index 2026: 7.6% of modelled areas price below the model&#39;s fair value | UK Housing Data">
+  <meta property="og:description" content="Across 315 local authority areas, 7.6% price below and 9.8% above the fair value their incomes, rents and employment imply.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uk-housing.dataindp.com/fair-value-">
+  <meta property="og:site_name" content="UK Housing Data">
+  <meta property="og:image" content="https://uk-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "UK Housing Data",
+  "url": "https://uk-housing.dataindp.com",
+  "description": "UK house prices by local authority area: average prices, annual change, five-year trends and sales volumes from the UK House Price Index.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "UK Housing Data",
+    "url": "https://uk-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./static/style.css?v=20261224a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="./" class="logo">UK Housing Data</a>
+    </div>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./areas.html">All Areas</a>
+      <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/best-market-score.html">Market Score</a>
+      <a href="./rankings/most-expensive.html">Rankings</a>
+      <a href="./tools/budget-matcher.html">Tools</a>
+      <a href="./blog/">Blog</a>
+      <a href="./methodology.html">Methodology</a>
+      <a href="./about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<nav class="breadcrumb"><a href="./">Home</a> › <span>Fair Value Index</span></nav>
+<h1>UK Fair Value Index 2026: 7.6% of modelled areas price below the model&#39;s fair value</h1>
+<p class="page-meta">UK House Price Index · October 2026 · fair-value model on 315 modelled areas</p>
+
+<p>Every area page on this site prices its market against a fair-value model built
+from local incomes, rents and employment. This report pulls those verdicts into a
+single national view: of the <strong>315 modelled areas</strong>,
+24 look <strong>undervalued</strong> (7.6%),
+31 look <strong>overvalued</strong> (9.8%),
+and 260 sit within the ±15% fair band.</p>
+
+<h2>The distribution</h2>
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="UK Fair Value Index distribution: 315 areas modelled" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="760" height="300" fill="#f8fafc" rx="6"/><rect x="198.5" y="223.3" width="35.4" height="32.7" fill="#1e7d46"/><rect x="234.9" y="210.2" width="35.4" height="45.8" fill="#1e7d46"/><rect x="271.3" y="171.0" width="35.4" height="85.0" fill="#94a3b8"/><rect x="307.7" y="92.5" width="35.4" height="163.5" fill="#94a3b8"/><rect x="344.1" y="59.8" width="35.4" height="196.2" fill="#94a3b8"/><rect x="380.5" y="50.0" width="35.4" height="206.0" fill="#94a3b8"/><text x="398.2" y="46.0" font-size="11" fill="#1a3d5c" text-anchor="middle">63</text><rect x="416.9" y="131.7" width="35.4" height="124.3" fill="#94a3b8"/><rect x="453.3" y="180.8" width="35.4" height="75.2" fill="#94a3b8"/><rect x="489.7" y="200.4" width="35.4" height="55.6" fill="#b4552d"/><rect x="526.1" y="220.0" width="35.4" height="36.0" fill="#b4552d"/><rect x="562.5" y="246.2" width="35.4" height="9.8" fill="#b4552d"/><line x1="270.8" y1="36" x2="270.8" y2="252" stroke="#1a3d5c" stroke-dasharray="4 3" stroke-width="1.5"/><text x="270.8" y="30" font-size="11" fill="#1a3d5c" text-anchor="middle">-15%</text><line x1="489.2" y1="36" x2="489.2" y2="252" stroke="#1a3d5c" stroke-dasharray="4 3" stroke-width="1.5"/><text x="489.2" y="30" font-size="11" fill="#1a3d5c" text-anchor="middle">+15%</text><text x="16.0" y="272" font-size="11" fill="#64748b" text-anchor="middle">-50%</text><text x="380.0" y="272" font-size="11" fill="#64748b" text-anchor="middle">0%</text><text x="744.0" y="272" font-size="11" fill="#64748b" text-anchor="middle">50%</text><text x="16" y="18" font-size="12" fill="#1a3d5c" font-weight="bold">UK Fair Value Index — how far prices sit from the model</text><text x="744" y="290" font-size="11" fill="#64748b" text-anchor="end">315 areas modelled</text></svg>
+<p class="chart-note">Share of the latest asking-equivalent price versus the model's
+implied value, per area. Dashed lines mark the ±15% verdict thresholds. Read the
+per-area verdicts on any <a href="./areas.html">area page</a>.</p>
+
+<h2>Embed this chart</h2>
+<p>The chart is a plain SVG file — copy this snippet into any article or CMS block:</p>
+<pre><code>&lt;img src=&#34;https://uk-housing.dataindp.com/static/fair_value_index.svg&#34; alt=&#34;UK Fair Value Index — distribution of fair-value gaps across 315 local authority areas&#34; width=&#34;760&#34; height=&#34;300&#34; loading=&#34;lazy&#34;&gt;</code></pre>
+<p class="chart-note">Attribution appreciated: &ldquo;UK Housing Data, UK House Price Index data, OGL v3&rdquo;.</p>
+
+<h2>The most undervalued areas</h2>
+<table class="data-table">
+  <thead><tr><th>#</th><th>Area</th><th>Nation</th><th>Average price</th><th>Gap to fair value</th><th>Verdict</th></tr></thead>
+  <tbody>
+  
+  <tr><td>1</td><td><a href="./areas/tower-hamlets.html">Tower Hamlets</a></td><td>England</td><td>£460,854</td><td class="down">-24.0%</td><td>Undervalued</td></tr>
+  
+  <tr><td>2</td><td><a href="./areas/newcastle-upon-tyne.html">Newcastle upon Tyne</a></td><td>England</td><td>£213,968</td><td class="down">-23.8%</td><td>Undervalued</td></tr>
+  
+  <tr><td>3</td><td><a href="./areas/dartford.html">Dartford</a></td><td>England</td><td>£339,311</td><td class="down">-23.3%</td><td>Undervalued</td></tr>
+  
+  <tr><td>4</td><td><a href="./areas/stevenage.html">Stevenage</a></td><td>England</td><td>£303,561</td><td class="down">-22.6%</td><td>Undervalued</td></tr>
+  
+  <tr><td>5</td><td><a href="./areas/southampton.html">Southampton</a></td><td>England</td><td>£232,553</td><td class="down">-22.1%</td><td>Undervalued</td></tr>
+  
+  <tr><td>6</td><td><a href="./areas/portsmouth.html">Portsmouth</a></td><td>England</td><td>£240,746</td><td class="down">-22.0%</td><td>Undervalued</td></tr>
+  
+  <tr><td>7</td><td><a href="./areas/south-gloucestershire.html">South Gloucestershire</a></td><td>England</td><td>£334,184</td><td class="down">-21.8%</td><td>Undervalued</td></tr>
+  
+  <tr><td>8</td><td><a href="./areas/merthyr-tydfil.html">Merthyr Tydfil</a></td><td>Wales</td><td>£150,437</td><td class="down">-21.0%</td><td>Undervalued</td></tr>
+  
+  <tr><td>9</td><td><a href="./areas/lincoln.html">Lincoln</a></td><td>England</td><td>£184,973</td><td class="down">-20.4%</td><td>Undervalued</td></tr>
+  
+  <tr><td>10</td><td><a href="./areas/gateshead.html">Gateshead</a></td><td>England</td><td>£160,311</td><td class="down">-20.1%</td><td>Undervalued</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>The most overvalued areas</h2>
+<table class="data-table">
+  <thead><tr><th>#</th><th>Area</th><th>Nation</th><th>Average price</th><th>Gap to fair value</th><th>Verdict</th></tr></thead>
+  <tbody>
+  
+  <tr><td>1</td><td><a href="./areas/elmbridge.html">Elmbridge</a></td><td>England</td><td>£737,423</td><td class="up">+28.1%</td><td>Overvalued</td></tr>
+  
+  <tr><td>2</td><td><a href="./areas/powys.html">Powys</a></td><td>Wales</td><td>£235,791</td><td class="up">+27.4%</td><td>Overvalued</td></tr>
+  
+  <tr><td>3</td><td><a href="./areas/ceredigion.html">Ceredigion</a></td><td>Wales</td><td>£252,076</td><td class="up">+26.1%</td><td>Overvalued</td></tr>
+  
+  <tr><td>4</td><td><a href="./areas/derbyshire-dales.html">Derbyshire Dales</a></td><td>England</td><td>£337,194</td><td class="up">+23.2%</td><td>Overvalued</td></tr>
+  
+  <tr><td>5</td><td><a href="./areas/north-devon.html">North Devon</a></td><td>England</td><td>£280,584</td><td class="up">+23.2%</td><td>Overvalued</td></tr>
+  
+  <tr><td>6</td><td><a href="./areas/waltham-forest.html">Waltham Forest</a></td><td>England</td><td>£525,701</td><td class="up">+22.9%</td><td>Overvalued</td></tr>
+  
+  <tr><td>7</td><td><a href="./areas/birmingham.html">Birmingham</a></td><td>England</td><td>£234,548</td><td class="up">+22.1%</td><td>Overvalued</td></tr>
+  
+  <tr><td>8</td><td><a href="./areas/haringey.html">Haringey</a></td><td>England</td><td>£608,499</td><td class="up">+22.0%</td><td>Overvalued</td></tr>
+  
+  <tr><td>9</td><td><a href="./areas/bradford.html">Bradford</a></td><td>England</td><td>£189,613</td><td class="up">+21.7%</td><td>Overvalued</td></tr>
+  
+  <tr><td>10</td><td><a href="./areas/malvern-hills.html">Malvern Hills</a></td><td>England</td><td>£349,601</td><td class="up">+21.4%</td><td>Overvalued</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>By nation</h2>
+<table class="data-table">
+  <thead><tr><th>Nation</th><th>Areas modelled</th><th>Average gap</th><th>Undervalued</th><th>Fair</th><th>Overvalued</th></tr></thead>
+  <tbody>
+  
+  <tr><td>England</td><td>294</td><td>-0.1%</td><td>23</td><td>244</td><td>27</td></tr>
+  
+  <tr><td>Wales</td><td>21</td><td>+1.5%</td><td>1</td><td>16</td><td>4</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Download the data</h2>
+<p><a href="./data/fair_value_index.csv">fair_value_index.csv</a> —
+every modelled area with its latest price, fair-value gap and verdict, under the
+OGL v3.</p>
+
+
+<h2>Method recap</h2>
+<p class="chart-note">Cross-sectional OLS on LAD-level data · log(price) ~ 1 + log(pay_ft_median) + log(monthly_rent) + claimant_rate ·
+R² 0.9258 · 315 of 360 areas modelled ·
+thresholds ±15% ·
+model data 2026-12-31. Full detail:
+<a href="./methodology.html">methodology</a>.</p>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2027 UK Housing Data. UK House Price Index data (October 2026), published under the Open Government Licence v3.0.
+      <span class="data-as-of">Data as of 2027-01-02</span></p>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./areas.html">All Areas</a>
+      <a href="./compare/index.html">Compare</a>
+      <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/best-market-score.html">Market Score</a>
+      <a href="./rankings/most-expensive.html">Rankings</a>
+      <a href="./tools/budget-matcher.html">Tools</a>
+      <a href="./blog/">Blog</a>
+      <a href="./methodology.html">Methodology</a>
+      <a href="./about.html">About</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>HM Land Registry / ONS UK House Price Index</strong>. Contains HM Land Registry and
+      ONS data &copy; Crown copyright and database rights, used under the
+      <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.
+      The UK HPI is published monthly by HM Land Registry in partnership with ONS.
+      This site is independent and not endorsed by HM Land Registry or ONS.<br>
+      Average prices are cash (non-seasonally adjusted) prices for residential properties sold each month.
+    </p>
+
+    <p class="footer-attribution">
+      UK HPI — <a href="https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads" target="_blank" rel="noopener">gov.uk/uk-house-price-index</a>
+      · Licence — <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">OGL v3.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

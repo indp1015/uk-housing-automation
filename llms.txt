@@ -377,6 +377,7 @@ Independent UK house price statistics for 360 local authority areas, generated d
 - https://uk-housing.dataindp.com/rankings/upgrade-opportunity.html: the biggest EPC upgrade opportunities
 - https://uk-housing.dataindp.com/rankings/green-belt.html: Green Belt supply constraints
 - https://uk-housing.dataindp.com/rankings/flood-risk.html: properties at risk of flooding
+- https://uk-housing.dataindp.com/fair-value-index.html: the UK Fair Value Index report — how far every modelled area sits from fair value, with an embeddable chart and CSV download
 
 ## Tools
 
